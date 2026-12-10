@@ -1,0 +1,712 @@
+/* ================= 1. CARGA DE LA FUENTE BUTTERPOP ================= */
+@font-face {
+  font-family: 'Butterpop';
+  src: url('./fonts/Butterpop.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ================= 2. VARIABLES Y PALETA DE COLORES ================= */
+:root {
+  --color-primary-blue: #383188;
+  --color-purple: #5e378d;
+  --color-pink: #e83085;
+  --color-orange: #f59b10;
+  --color-cyan: #55c3eb;
+  --color-green: #80BA27; /* Verde oficial actualizado */
+
+  /* Tipografías requeridas */
+  --font-display: 'Butterpop', 'Fredoka', cursive, sans-serif;
+  --font-body: 'Nunito', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-primary-blue);
+  color: #ffffff;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+}
+
+/* ================= 3. MENÚ SUPERIOR (NAVBAR) ================= */
+.navbar {
+  background-color: var(--color-primary-blue);
+  padding: 16px 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.28);
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  position: relative;
+  width: 112px;
+  height: 64px;
+  flex-shrink: 0;
+  justify-content: center;
+  /* Encuadre del dibujo: PNG de 1080²; alfa visible x=150..903, y=341..749. */
+  overflow: hidden;
+}
+
+.brand-logo img {
+  position: absolute;
+  width: 137px;
+  height: 137px;
+  max-width: none;
+  left: -11px;
+  top: -37px;
+  transition: transform 0.25s ease;
+}
+
+.brand-logo:hover img,
+.brand-logo:hover svg {
+  transform: scale(1.06) rotate(-2deg);
+}
+
+.svg-kusi-logo {
+  max-height: 52px;
+  height: auto;
+  width: 100%;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.25));
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.btn-nav {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: 0.5px;
+  padding: 10px 26px;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-pink {
+  background-color: var(--color-pink);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(232, 48, 133, 0.4);
+}
+
+.btn-pink:hover {
+  background-color: #f73f95;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(232, 48, 133, 0.6);
+}
+
+.btn-green {
+  background-color: var(--color-green);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(128, 186, 39, 0.4);
+}
+
+.btn-green:hover {
+  background-color: #92d32d;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(128, 186, 39, 0.6);
+}
+
+/* ================= 4. HEADER / HERO ================= */
+.hero-section {
+  background: linear-gradient(180deg, #d82b7b 0%, #a62f8d 25%, #66358e 58%, #3c3289 88%, #383188 100%);
+  padding: 50px 24px 85px 24px;
+  position: relative;
+}
+
+.hero-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 30px;
+  min-height: 480px;
+}
+
+.hero-text {
+  padding-right: 20px;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: 3.6rem;
+  line-height: 1.15;
+  color: #ffffff;
+  margin-bottom: 24px;
+  letter-spacing: 0.5px;
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+}
+
+.hero-description {
+  font-family: var(--font-body);
+  font-size: 1.18rem;
+  line-height: 1.6;
+  color: #fce8f2;
+  font-weight: 700;
+  max-width: 530px;
+}
+
+.hero-llama-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.llama-glow {
+  position: absolute;
+  width: 410px;
+  height: 410px;
+  background: radial-gradient(circle, rgba(85, 195, 235, 0.65) 0%, rgba(85, 195, 235, 0.25) 50%, rgba(85, 195, 235, 0) 75%);
+  border-radius: 50%;
+  z-index: 1;
+  animation: pulseGlow 4s ease-in-out infinite alternate;
+}
+
+@keyframes pulseGlow {
+  0% { transform: scale(0.95); opacity: 0.75; }
+  100% { transform: scale(1.1); opacity: 1; }
+}
+
+.hero-llama-img {
+  position: relative;
+  z-index: 2;
+  max-height: 500px;
+  max-width: 100%;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 18px 35px rgba(0, 0, 0, 0.35));
+  animation: gentleFloat 5s ease-in-out infinite alternate;
+}
+
+@keyframes gentleFloat {
+  0% { transform: translateY(0px); }
+  100% { transform: translateY(-12px); }
+}
+
+/* ================= 5. CONTENEDOR PRINCIPAL ================= */
+.main-content {
+  max-width: 1100px;
+  width: 100%;
+  flex: 1;
+  margin: 0 auto;
+  padding: 0 20px 90px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 75px;
+}
+
+/* ================= 6. SECCIÓN: REALIDAD AUMENTADA ================= */
+.ar-main-card {
+  background: #ffffff;
+  border-radius: 40px;
+  padding: 45px 50px;
+  color: var(--color-primary-blue);
+  border: 4px solid var(--color-pink);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.ar-top-row {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  align-items: center;
+  gap: 35px;
+}
+
+.ar-llama-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ar-llama-scanner {
+  max-height: 250px;
+  max-width: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.15));
+  transition: transform 0.3s ease;
+}
+
+.ar-llama-scanner:hover {
+  transform: scale(1.05) rotate(-1deg);
+}
+
+.ar-top-text h2 {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  line-height: 1.15;
+  color: var(--color-pink);
+  margin-bottom: 14px;
+  letter-spacing: 0.5px;
+}
+
+.ar-top-text p {
+  font-family: var(--font-body);
+  font-size: 1.08rem;
+  line-height: 1.6;
+  color: #4b448a;
+  font-weight: 700;
+}
+
+/* Caja de los 4 Mundos */
+.ar-interactive-box {
+  background: #fdf2f7;
+  border-radius: 28px;
+  padding: 30px 25px;
+  text-align: center;
+  border: 2px solid rgba(232, 48, 133, 0.2);
+}
+
+.ar-interactive-box h3 {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  color: var(--color-pink);
+  margin-bottom: 24px;
+  letter-spacing: 0.5px;
+}
+
+.ar-worlds-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.world-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  appearance: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(232, 48, 133, 0.2);
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
+  min-width: 0;
+  transition: transform 0.25s ease;
+}
+
+.world-item:is(:hover, :focus-visible) {
+  transform: translateY(-8px);
+}
+
+.world-stage-thumb {
+  width: 130px;
+  height: 130px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.world-stage-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,0.18));
+}
+
+.world-item:is(:hover, :focus-visible) .world-stage-thumb img {
+  transform: scale(1.1);
+}
+
+.world-diorama-fallback {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+  border: 4px solid #ffffff;
+}
+
+.btn-world-pill {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  letter-spacing: 0.5px;
+  padding: 10px 18px;
+  border-radius: 14px;
+  color: #ffffff;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 48px;
+  transition: all 0.25s ease;
+}
+
+.btn-world-pill:hover,
+.world-item:focus-visible .btn-world-pill {
+  filter: brightness(1.08);
+  transform: scale(1.03);
+}
+
+.world-item:is(:active, .is-pressed) { transform: translateY(-2px) scale(0.98); }
+.world-item:is(:active, .is-pressed) .world-stage-thumb img { transform: scale(1.04); }
+.world-item:is(:active, .is-pressed) .btn-world-pill {
+  transform: scale(0.98);
+  filter: brightness(1.08);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+}
+
+.pill-colores { background-color: var(--color-cyan); }
+.pill-cocina { background-color: var(--color-pink); }
+.pill-granja { background-color: var(--color-green); }
+.pill-familia {
+  background-color: var(--color-purple);
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+/* ================= 7. SECCIÓN: ¿CÓMO SE JUEGA? ================= */
+.how-to-play-section {
+  text-align: center;
+}
+
+.how-header {
+  margin-bottom: 35px;
+}
+
+.how-header h2 {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  color: var(--color-green);
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.how-header p {
+  font-family: var(--font-body);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #e2e1f4;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.manual-download-card {
+  background: #ffffff;
+  border-radius: 40px;
+  padding: 45px 50px;
+  color: var(--color-primary-blue);
+  border: 4px solid var(--color-green);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  align-items: center;
+  gap: 45px;
+  text-align: left;
+}
+
+.manual-cover-box {
+  border: 0;
+  background: none;
+  padding: 0;
+  width: 100%;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.manual-cover-img {
+  max-width: 100%;
+  object-fit: contain;
+  max-height: 330px;
+  width: auto;
+  border-radius: 18px;
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.manual-cover-img:hover {
+  transform: translateY(-6px) rotate(-1deg);
+}
+
+.manual-info h3 {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  line-height: 1.15;
+  color: var(--color-green);
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+}
+
+.manual-info p {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #4b448a;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.btn-download-action {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  letter-spacing: 0.5px;
+  padding: 13px 40px;
+  border-radius: 999px;
+  background-color: var(--color-green);
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 6px 18px rgba(128, 186, 39, 0.45);
+  transition: all 0.25s ease;
+}
+
+.btn-download-action:hover {
+  background-color: #92d32d;
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 8px 24px rgba(128, 186, 39, 0.6);
+}
+
+/* ================= 8. FOOTER ================= */
+.site-footer {
+  background-color: #2b2569;
+  padding: 40px 48px 30px 48px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-top {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 25px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-links {
+  display: flex;
+  gap: 28px;
+}
+
+.footer-links a {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: var(--color-pink);
+}
+
+.footer-bottom {
+  max-width: 1100px;
+  margin: 20px auto 0 auto;
+  text-align: center;
+  font-size: 0.95rem;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+/* ================= 9. MODALES ================= */
+body > .navbar, body > .hero-section, body > .site-footer { flex-shrink: 0; }
+
+.modal-content {
+  background: #ffffff;
+  border-radius: 28px;
+  width: 100%;
+  padding: 30px;
+  text-align: center;
+  color: var(--color-primary-blue);
+  position: relative;
+  animation: modalFadeIn 0.3s ease;
+}
+
+@keyframes modalFadeIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 22px;
+  font-size: 2rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: #777;
+}
+
+.download-modal-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.btn-manual-choice {
+  gap: 10px;
+  padding: 14px 12px;
+  border-radius: 16px;
+  font-family: var(--font-body);
+  font-weight: 800;
+  font-size: 1.05rem;
+  border: 2px solid var(--color-green);
+  background: #f8fafc;
+  color: var(--color-primary-blue);
+  cursor: pointer;
+  text-decoration: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.25s ease;
+}
+
+.btn-manual-choice:hover {
+  background: var(--color-green);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Adaptabilidad */
+@media (max-width: 900px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-text {
+    padding-right: 0;
+  }
+
+  .hero-description {
+    margin: 0 auto;
+  }
+
+  .hero-title {
+    font-size: 2.8rem;
+  }
+
+  .ar-top-row, .manual-download-card {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 30px 20px;
+  }
+
+  .manual-info {
+    text-align: center;
+  }
+
+  .ar-worlds-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .navbar {
+    padding: 14px 20px;
+  }
+
+  .btn-nav {
+    padding: 8px 16px;
+    font-size: 1rem;
+  }
+}
+
+/* Ajustes de integración: categorías, manuales y pantallas pequeñas. */
+html { scroll-padding-top: 150px; }
+.world-status { margin-top: 10px; font-size: 0.85rem; font-weight: 800; line-height: 1.4; }
+.category-intro { margin: -8px auto 24px; max-width: 650px; line-height: 1.6; }
+.hero-container > *, .ar-top-row > *, .manual-download-card > * { min-width: 0; }
+.kusi-dialog { border: 0; border-radius: 28px; padding: 0; margin: auto; width: calc(100% - 32px); max-width: 740px; max-height: calc(100vh - 32px); max-height: calc(100dvh - 32px); overflow-y: auto; }
+.kusi-dialog::backdrop { background: rgba(14, 11, 40, 0.88); backdrop-filter: blur(8px); }
+.kusi-dialog:not([open]) { display: none; }
+.preparation-dialog { max-width: 540px; }
+.preparation-title { font-family: var(--font-display); font-size: 2rem; color: var(--color-pink); margin: 12px 20px; }
+#category-description { line-height: 1.6; margin: 20px 0 24px; }
+.manual-modal-title { font-family: var(--font-display); font-size: 2rem; color: var(--color-green); margin: 12px 20px; }
+#manual-description { font-size: 1.05rem; color: #555; line-height: 1.5; }
+.manual-part { min-width: 0; }
+.manual-preview { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; color: var(--color-primary-blue); font-weight: 800; }
+.manual-preview img { display: block; width: 100%; height: 180px; object-fit: contain; }
+#download-both { margin-top: 20px; width: 100%; }
+.download-note { margin-top: 12px; font-size: 0.85rem; line-height: 1.5; color: #555; }
+body.dialog-open { overflow: hidden; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--color-orange); outline-offset: 5px; }
+@media (max-width: 600px) {
+  .navbar { flex-wrap: wrap; justify-content: center; gap: 14px; }
+  .nav-buttons { justify-content: center; flex-wrap: wrap; gap: 10px; }
+  .hero-section { padding: 36px 20px 55px; }
+  .hero-title { font-size: 2.3rem; }
+  .hero-description { font-size: 1.05rem; }
+  .llama-glow { width: min(80vw, 340px); height: min(80vw, 340px); }
+  .main-content { padding: 0 12px 55px; gap: 45px; }
+  .ar-main-card { padding: 24px 14px; border-radius: 28px; }
+  .ar-top-row { padding: 0; gap: 24px; }
+  .ar-top-text h2, .manual-info h3 { font-size: 2rem; }
+  .ar-interactive-box { padding: 24px 10px; }
+  .ar-worlds-grid { gap: 24px 10px; }
+  .world-stage-thumb { width: min(100%, 130px); height: auto; aspect-ratio: 1; }
+  .btn-world-pill { font-size: 1rem; padding: 10px 8px; }
+  .pill-familia { font-size: 0.9rem; }
+  .how-header h2 { font-size: 2.5rem; }
+  .how-header p { font-size: 1.1rem; }
+  .manual-download-card { padding: 28px 18px; gap: 28px; border-radius: 28px; }
+  .btn-download-action { padding: 13px 24px; max-width: 100%; }
+  .site-footer { padding: 30px 20px; }
+  .footer-top { flex-direction: column; gap: 24px; }
+  .footer-links { flex-wrap: wrap; justify-content: center; gap: 18px; }
+  .kusi-dialog .modal-content { padding: 24px 16px; }
+  .download-modal-options { grid-template-columns: 1fr; }
+  .manual-modal-title { font-size: 1.6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .world-item, .world-item img, .world-item .btn-world-pill,
+  .brand-logo img, .brand-logo svg { transform: none !important; }
+}
