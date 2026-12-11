@@ -2,7 +2,6 @@
   'use strict';
 
   const dialog = document.getElementById('downloadModal');
-  const categoryDialog = document.getElementById('categoryModal');
   const downloadStatus = document.getElementById('download-status');
   const downloadBoth = document.getElementById('download-both');
 
@@ -32,13 +31,6 @@
 
   document.querySelectorAll('[data-open-manual]').forEach((button) => {
     button.addEventListener('click', () => showDialog(dialog));
-  });
-
-  document.querySelectorAll('[data-category]').forEach((button) => {
-    button.addEventListener('click', () => {
-      document.getElementById('category-title').textContent = button.dataset.category;
-      showDialog(categoryDialog);
-    });
   });
 
   const categories = [...document.querySelectorAll('.world-item')];

@@ -1,71 +1,63 @@
-# Kusi — resumen del proyecto
+# Kusi
 
-## Estado actual
+Aplicación web educativa para aprender quechua con cartas físicas, modelos 3D y audio. Las cuatro categorías están habilitadas en el mismo visor modular, con cinco cartas por categoría.
 
-Kusi es un proyecto web educativo en español para aprender quechua jugando. El repositorio contiene una página de presentación interactiva y, por separado, un visor de realidad aumentada (RA) que carga un runtime incluido en `external/`.
+## Categorías disponibles
 
-No hay `package.json`, gestor de dependencias, scripts de build ni pruebas configuradas en la raíz. La página principal está escrita directamente en HTML, CSS y JavaScript; la escena de RA está serializada en `bundle.js`. No se detectó un flujo de desarrollo o despliegue documentado.
+- **Granja:** Conejo, Gallo, Pato, Cerdo y Oveja.
+- **Cocina:** Pan, Huevo, Leche, Cuchara y Plato.
+- **Colores:** Rojo, Azul, Amarillo, Verde y Arcoíris.
+- **Familia:** Papá, Mamá, Hijo, Hija y Familia.
 
-## Árbol del proyecto
+Los cuatro enlaces de la landing abren respectivamente ra.html?categoria=granja, ra.html?categoria=cocina, ra.html?categoria=colores y ra.html?categoria=familia. Desde cualquier visor se puede volver a las categorías y elegir otra.
 
-Se omiten archivos binarios, recursos pesados, dependencias/runtime compilados y carpetas de build. Se muestran las ubicaciones de los recursos omitidos para que se entienda qué necesita la escena.
+## Ejecutar y probar
 
-```text
-.
-├── assets/
-│   ├── 1Mira_es_un_conejo.m4a       [audio, omitido]
-│   └── cuy.glb                      [modelo 3D de ~70,8 MB, omitido]
-├── external/
-│   ├── runtime/
-│   │   ├── LICENSE
-│   │   └── resources/               [fuentes, decodificadores y otros recursos omitidos]
-│   └── xr/
-│       ├── LICENSE
-│       └── resources/                [modelos y workers omitidos]
-├── image-targets/
-│   ├── conejo.json
-│   └── [imágenes PNG del objetivo, omitidas]
-├── bundle.js
-├── index.html
-├── realidad-aumentada.html
-└── PROYECTO.md
-```
+1. Abrir la carpeta del proyecto en VS Code y utilizar **Open with Live Server** sobre index.html, o el botón **Go Live**. El puerto configurado es 5501.
+2. Abrir http://127.0.0.1:5501/index.html. No abrir los archivos directamente desde el explorador: los módulos y recursos necesitan un servidor HTTP.
+3. Para probar desde un celular, mantener Live Server abierto y ejecutar en otra terminal:
 
-`external/` también contiene los runtimes JavaScript de terceros para la aplicación y RA; se omiten del árbol por ser archivos compilados/pesados. En particular, `index.html` carga `external/runtime/runtime.js` y `external/xr/xr.js`.
+~~~powershell
+cloudflared tunnel --url http://127.0.0.1:5501
+~~~
 
-## Archivos clave
+Abrir en el celular la URL HTTPS que muestra cloudflared, elegir categoría y permitir el acceso a la cámara. Es el procedimiento de [Quick Tunnels](https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/) con la herramienta ya disponible. Mantener ambos procesos abiertos durante la demostración.
 
-- `index.html`: página principal en español; contiene el diseño, estilos y lógica interactiva de la experiencia educativa.
-- `realidad-aumentada.html`: visor independiente de RA; carga los runtimes locales, `bundle.js` y controla el audio y el mensaje superpuesto según la detección de tarjetas.
-- `bundle.js`: registra un componente de ejemplo, define la escena de RA e inicializa la aplicación del runtime.
-- `image-targets/conejo.json`: metadatos del objetivo planar de imagen llamado `conejo`, usado para el seguimiento de RA.
-- `assets/cuy.glb`: modelo 3D de cuy referenciado por la escena.
-- `assets/1Mira_es_un_conejo.m4a`: audio en bucle referenciado por la escena.
-- `external/runtime/`: runtime y recursos para representar la escena; incluye su licencia.
-- `external/xr/`: runtime y recursos para capacidades de realidad extendida; incluye su licencia.
+Presentar una carta de la categoría elegida, con buena iluminación. Activar audio para escucharla; al perder la carta se detiene la reproducción. El botón permite silenciar y volver a activar el sonido. El enlace superior regresa a la landing.
 
-## Dependencias y configuración
+Cada entrada muestra un mensaje de preparación. La inicialización de la escena no certifica que todos los modelos hayan terminado de descargarse: la primera carga puede tardar. Ante un error, revisar permisos de cámara y conexión y volver a entrar desde la landing.
 
-No existe `package.json` ni otro manifiesto de dependencias de la aplicación en la raíz, por lo que no hay contenido de `package.json` que reproducir ni comandos npm definidos.
+## Arquitectura
 
-La configuración disponible está integrada directamente en los HTML y el bundle:
+Proyecto estático, sin frameworks ni proceso de compilación requerido. index.html y landing/ contienen el diseño, las animaciones y los manuales existentes. ra.html y ra/ son el visor principal:
 
-- `index.html` define idioma español (`lang="es"`), estilos CSS y JavaScript inline; solicita las fuentes Fredoka, Nunito e Inter a Google Fonts.
-- `realidad-aumentada.html` usa el título “Kusi — Visor RA” y carga `external/runtime/runtime.js`, `external/xr/xr.js` y luego `bundle.js`. También intercepta la creación de contextos Web Audio para mantenerlos suspendidos hasta detectar una tarjeta.
-- `bundle.js` configura una cámara orientada a RA en móviles y una escena asociada al objetivo `conejo`.
+- categorias.json mantiene las 20 asociaciones verificadas y sus estados de habilitación, ahora todos activos.
+- app.mjs valida la categoría y carga solamente sus cinco JSON de seguimiento.
+- scene.mjs deriva de la escena de 63 entidades una escena de 13: cinco objetivos, cinco modelos, cámara y dos luces. Conserva las transformaciones y configuración originales.
+- runtime.mjs registra los cinco objetivos antes de inicializar los runtimes locales XR8/ECS de external/.
+- audio.mjs controla un único elemento de audio con las cinco rutas de la categoría.
 
-## Resumen del código existente
+La escena de referencia contiene las 20 cartas, pero al runtime se entregan únicamente las cinco elegidas. Los GLB, audios, objetivos y runtimes se conservan sin modificar. No hay dependencias del respaldo externo en la aplicación activa.
 
-### Página educativa (`index.html`)
+El inventario técnico permanece en docs/inventario-20-cartas.json. Se conservan las asociaciones e identificadores originales: Conejo → cuy.glb, Amarillo → amarrilo, Papá → papá y Mamá → mamá. Los nombres visibles usan las etiquetas en español.
 
-Es una landing page responsive para público infantil, con una paleta de colores y tipografías definidas mediante variables CSS. Presenta el juego Kusi, secciones sobre personajes, realidad aumentada, instrucciones y material imprimible.
+## Comprobaciones y límites
 
-La sección de personajes incluye cuatro pestañas y una tarjeta interactiva. El arreglo `charactersData` mantiene los datos pedagógicos de cada personaje; `selectCharacter(idx)` actualiza la pestaña y el contenido mostrado, `toggleCardFlip()` voltea la tarjeta y `playFriendlyChime(event)` genera un tono con Web Audio API para dar respuesta al botón de audio.
+Ejecutar desde la raíz:
 
-### Escena de RA (`bundle.js` y `realidad-aumentada.html`)
+~~~powershell
+node --test tests/ra.test.mjs
+git diff --check
+~~~
 
-`realidad-aumentada.html` carga la escena en el runtime incluido y muestra inicialmente el mensaje para apuntar la cámara a una tarjeta Kusi. El visor escucha eventos de detección y pérdida de objetivos de imagen: al detectar una tarjeta, actualiza el mensaje con su nombre cuando está disponible y reactiva los contextos de audio y los elementos `<audio>`; al perderla, vuelve al mensaje inicial y silencia el audio. Un ciclo de animación mantiene el audio silenciado mientras no haya un objetivo visible.
+Las pruebas verifican las 20 cartas, recursos existentes, navegación, aislamiento de las cuatro categorías, cinco modelos y objetivos por inicialización, audio y errores básicos. Incluyen un servidor HTTP local y simulaciones del visor; no sustituyen las pruebas físicas.
 
-El bundle registra `example-component` y crea una escena con cámara, luces y un objetivo de imagen llamado `conejo`. Al reconocer ese objetivo, la escena asocia el modelo `assets/cuy.glb` y reproduce en bucle `assets/1Mira_es_un_conejo.m4a`.
+El usuario ha comprobado el funcionamiento de Kusi v1.0 y autorizado su publicación. Esta validación fue realizada por el usuario; las comprobaciones del agente son automatizadas y simuladas.
 
-El objetivo y sus imágenes derivadas viven en `image-targets/`; los datos del modelo y el audio están en `assets/`. Esos recursos binarios, incluido el modelo de aproximadamente 70,8 MB, deben conservarse para que la experiencia de RA pueda cargarlos.
+La carga inicial elevada sigue pendiente. La optimización de modelos, el diagnóstico avanzado y la carga bajo demanda son mejoras futuras; no se implementaron para esta entrega.
+
+## Conservación del trabajo anterior
+
+Se mantienen las reducciones de recursos de E y E.2. El visor histórico está fuera del repositorio, reutilizando el respaldo recursos-20-cartas-2026-12-11-821ebc0 y el servidor de separacion-legado-2026-12-11-821ebc0/visor-historico, dentro de la ubicación de respaldos acordada. Su README contiene las instrucciones de ejecución y restauración; no se recupera en el proyecto activo.
+
+Versión funcional: Kusi v1.0. El desarrollo se conserva en feature/nueva-landing y se integra a main mediante Pull Request. Contexto.md permanece sin modificar y fuera del seguimiento de Git. No se incluyen respaldos ni credenciales en la aplicación.

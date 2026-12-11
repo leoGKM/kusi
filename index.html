@@ -88,11 +88,11 @@
       <!-- Recuadro interactivo de las 4 categorías / mundos 3D -->
       <div class="ar-interactive-box" id="categorias">
         <h3>Activa la realidad aumentada</h3>
-        <p class="category-intro">Elige Granja para descubrir conejo, gallo, pato, cerdo y oveja. Las demás experiencias de RA están en preparación.</p>
+        <p class="category-intro">Elige una categoría y descubre sus cinco cartas con realidad aumentada.</p>
 
         <div class="ar-worlds-grid">
           <!-- 1. Colores -->
-          <button type="button" class="world-item world-pending" data-category="Colores" aria-haspopup="dialog" aria-controls="categoryModal">
+          <a class="world-item" href="./ra.html?categoria=colores" aria-describedby="colores-status">
             <span class="world-stage-thumb">
               <img src="./landing/images/cat_colore.png"
                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
@@ -100,11 +100,11 @@
               <span class="world-diorama-fallback" style="display:none; background:#dff6ff;">🎨</span>
             </span>
             <span class="btn-world-pill pill-colores">Colores</span>
-            <span class="world-status">RA en preparación</span>
-          </button>
+            <span class="world-status" id="colores-status">Abrir RA · 5 cartas disponibles</span>
+          </a>
 
           <!-- 2. Cocina -->
-          <button type="button" class="world-item world-pending" data-category="Cocina" aria-haspopup="dialog" aria-controls="categoryModal">
+          <a class="world-item" href="./ra.html?categoria=cocina" aria-describedby="cocina-status">
             <span class="world-stage-thumb">
               <img src="./landing/images/cat_cocina.png"
                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
@@ -112,11 +112,11 @@
               <span class="world-diorama-fallback" style="display:none; background:#ffe4f1;">🍲</span>
             </span>
             <span class="btn-world-pill pill-cocina">Cocina</span>
-            <span class="world-status">RA en preparación</span>
-          </button>
+            <span class="world-status" id="cocina-status">Abrir RA · 5 cartas disponibles</span>
+          </a>
 
           <!-- 3. Granja -->
-          <a class="world-item" href="./realidad-aumentada.html" aria-describedby="granja-status">
+          <a class="world-item" href="./ra.html?categoria=granja" aria-describedby="granja-status">
             <span class="world-stage-thumb">
               <img src="./landing/images/cat_granja.png"
                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
@@ -127,17 +127,17 @@
             <span class="world-status" id="granja-status">Abrir RA · 5 cartas disponibles</span>
           </a>
 
-          <!-- 4. Familia y buenos modales -->
-          <button type="button" class="world-item world-pending" data-category="Familia y buenos modales" aria-haspopup="dialog" aria-controls="categoryModal">
+          <!-- 4. Familia -->
+          <a class="world-item" href="./ra.html?categoria=familia" aria-describedby="familia-status">
             <span class="world-stage-thumb">
               <img src="./landing/images/cat_familia.png"
                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
-                   alt="Categoría Familia y buenos modales">
+                   alt="Categoría Familia">
               <span class="world-diorama-fallback" style="display:none; background:#efe9f8;">🏡</span>
             </span>
-            <span class="btn-world-pill pill-familia">Familia y buenos modales</span>
-            <span class="world-status">RA en preparación</span>
-          </button>
+            <span class="btn-world-pill pill-familia">Familia</span>
+            <span class="world-status" id="familia-status">Abrir RA · 5 cartas disponibles</span>
+          </a>
         </div>
       </div>
     </section>
@@ -234,14 +234,6 @@
       </div>
       <button type="button" id="download-both" class="btn-nav btn-green">Descargar Ambos Archivos</button>
       <p class="download-note" id="download-status" role="status">Si tu navegador limita las descargas múltiples, utiliza los enlaces de cada parte.</p>
-    </div>
-  </dialog>
-  <dialog id="categoryModal" class="kusi-dialog preparation-dialog" aria-labelledby="category-title" aria-describedby="category-description">
-    <div class="modal-content">
-      <button type="button" class="modal-close" data-close-dialog aria-label="Cerrar el mensaje" autofocus>&times;</button>
-      <h3 id="category-title" class="preparation-title">Experiencia en preparación</h3>
-      <p id="category-description">La experiencia de realidad aumentada de esta categoría está en preparación.</p>
-      <button type="button" class="btn-nav btn-pink" data-close-dialog>Entendido</button>
     </div>
   </dialog>
   <script src="./landing/landing.js" defer></script>

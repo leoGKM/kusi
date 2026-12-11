@@ -1,34 +1,24 @@
 {
   "schemaVersion": 1,
-  "groupingProvisional": true,
+  "groupingProvisional": false,
   "source": {
-    "bundle": "bundle.js",
     "bundleSha256": "c20fc4ba0f204e72bd918101c1b9c28fa8c415db4bcacc16b273005d50062c3f",
     "referenceCommit": "92547af26ba34cfdae1ae3cf835c76d2101af8bc",
-    "scene": "ra/escena-original.json"
+    "scene": "ra/escena-original.json",
+    "sceneScope": "approved-20",
+    "fullSceneEntityCount": 183,
+    "kind": "historical-export"
   },
   "issues": [
     {
-      "id": "duplicate-color",
-      "target": "color",
-      "description": "El bundle registra color dos veces; no se replica esa duplicación en el nuevo catálogo."
+      "id": "conejo-model-association",
+      "target": "conejo",
+      "description": "Se conserva la asociación funcional original conejo → assets/cuy.glb; pendiente validación del contenido."
     },
     {
-      "id": "missing-caballo",
-      "target": "caballo",
-      "description": "Caballo tiene entidad y archivos de seguimiento, pero está ausente de imageTargetData en el bundle."
-    },
-    {
-      "id": "visual-associations",
-      "targets": [
-        "conejo",
-        "perdon"
-      ],
-      "description": "Pendiente confirmar conejo → cuy.glb y perdon → hasta_luego.glb. Se conservan las asociaciones originales."
-    },
-    {
-      "id": "provisional-grouping",
-      "description": "Los cuatro grupos de 15 cartas requieren confirmación del equipo."
+      "id": "amarillo-identifier",
+      "target": "amarrilo",
+      "description": "Nombre visible Amarillo; objetivo amarrilo y nombre de entidad amarilo. No se renombran recursos."
     }
   ],
   "categories": {
@@ -44,6 +34,7 @@
       ],
       "cards": [
         {
+          "label": "Conejo",
           "target": "conejo",
           "trackingFile": "image-targets/conejo.json",
           "model": "assets/cuy.glb",
@@ -56,42 +47,7 @@
           "originalRegistrationCount": 1
         },
         {
-          "target": "oso",
-          "trackingFile": "image-targets/oso.json",
-          "model": "assets/oso.glb",
-          "audio": "assets/1Mira_es_un_oso.m4a",
-          "entities": {
-            "target": "e3d20117-9797-4e85-b8d7-bd10f42cd527",
-            "model": "35569879-20e4-4906-94c8-144ae6fc17ff",
-            "audio": "081b7174-6b99-47c0-b036-2c5ee483c7a6"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "gato",
-          "trackingFile": "image-targets/gato.json",
-          "model": "assets/gato.glb",
-          "audio": "assets/1Mira_es_un_gato.m4a",
-          "entities": {
-            "target": "72c8c52e-0751-47ff-9f9c-63b922f102a4",
-            "model": "8c5eb92e-c9d5-4827-b0c9-d642ef11fe62",
-            "audio": "7b2e6cf6-8784-4cc9-ab10-a73b7aab6b38"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "cerdo",
-          "trackingFile": "image-targets/cerdo.json",
-          "model": "assets/cerdo.glb",
-          "audio": "assets/1Mira_es_un_cerdo.m4a",
-          "entities": {
-            "target": "28784ec4-fba5-4a3b-ac0d-22bc59453495",
-            "model": "a6232c28-276c-4057-9627-e91430e9692b",
-            "audio": "f6166125-e685-4140-a303-ec104e173a24"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
+          "label": "Gallo",
           "target": "gallo",
           "trackingFile": "image-targets/gallo.json",
           "model": "assets/Gallo.glb",
@@ -104,90 +60,7 @@
           "originalRegistrationCount": 1
         },
         {
-          "target": "oveja",
-          "trackingFile": "image-targets/oveja.json",
-          "model": "assets/Oveja.glb",
-          "audio": "assets/1Es_una_oveja.m4a",
-          "entities": {
-            "target": "2489e1ff-417f-4e4a-9790-6f0e62fdda33",
-            "model": "e50927e7-103e-483a-a85c-9b81e920200b",
-            "audio": "e212dc35-d8bb-418f-94b2-6f43a93805e9"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "zorro",
-          "trackingFile": "image-targets/zorro.json",
-          "model": "assets/zorro.glb",
-          "audio": "assets/1Mira_es_un_zorro.m4a",
-          "entities": {
-            "target": "45764f20-2199-41d1-9317-87b545f70caa",
-            "model": "f9ac9213-f744-4e55-aa23-706a3443f9a7",
-            "audio": "54476501-f997-4ae3-a68b-3e1a4a5a7c6b"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "condor",
-          "trackingFile": "image-targets/condor.json",
-          "model": "assets/Condor.glb",
-          "audio": "assets/1Mira_es_un_condor.m4a",
-          "entities": {
-            "target": "2418b50c-2d31-4164-8385-27cb5e5b7276",
-            "model": "6777b071-6817-40f6-9f16-11d5e2d9ea59",
-            "audio": "d6d1cd4c-3929-40b8-a717-0a77b064b75b"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "perro",
-          "trackingFile": "image-targets/perro.json",
-          "model": "assets/Perro.glb",
-          "audio": "assets/1Mira_es_un_perro.m4a",
-          "entities": {
-            "target": "5e27532a-bfbf-4da9-acba-2198508617eb",
-            "model": "4c9bd1ea-8674-4d44-8bc4-15660e9b862b",
-            "audio": "47580650-62fa-4f42-a47f-6562a8d809a6"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "sapo",
-          "trackingFile": "image-targets/sapo.json",
-          "model": "assets/Sapo.glb",
-          "audio": "assets/1Mira_es_un_sapo.m4a",
-          "entities": {
-            "target": "17aef721-2928-41d7-8b6b-321ccbaae2c0",
-            "model": "fc67a4cd-9187-41c5-b582-c41eab95f39d",
-            "audio": "2b50e85a-75b5-4815-a6ee-c11cab16b823"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "gusano",
-          "trackingFile": "image-targets/gusano.json",
-          "model": "assets/Oruga.glb",
-          "audio": "assets/1Es_un_gusano.m4a",
-          "entities": {
-            "target": "d826f319-5f76-4921-8646-b4947e5faec7",
-            "model": "ed00ed3c-8b47-4a24-9038-1cfd45896115",
-            "audio": "3f1f8fd9-8eb4-42de-a591-ae360e3a62cf"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "paloma",
-          "trackingFile": "image-targets/paloma.json",
-          "model": "assets/Paloma.glb",
-          "audio": "assets/1Mira_es_una_paloma.m4a",
-          "entities": {
-            "target": "cf72989c-3ca4-4066-bbe2-d6a86838aa44",
-            "model": "de610adc-8b28-47df-a7d1-a19b844edad6",
-            "audio": "05f41713-8ca5-4032-9ca3-9af9d7b2c893"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
+          "label": "Pato",
           "target": "pato",
           "trackingFile": "image-targets/pato.json",
           "model": "assets/Pato.glb",
@@ -200,26 +73,28 @@
           "originalRegistrationCount": 1
         },
         {
-          "target": "caballo",
-          "trackingFile": "image-targets/caballo.json",
-          "model": "assets/Caballo.glb",
-          "audio": "assets/1Es_un_caballo.m4a",
+          "label": "Cerdo",
+          "target": "cerdo",
+          "trackingFile": "image-targets/cerdo.json",
+          "model": "assets/cerdo.glb",
+          "audio": "assets/1Mira_es_un_cerdo.m4a",
           "entities": {
-            "target": "f6bbde27-2cb6-43ae-93c7-4c6b9675568a",
-            "model": "d4365b30-7e3a-4a1c-955c-7858db5af844",
-            "audio": "a704faf5-0ddc-44c6-9a2a-66be8d61c6dc"
+            "target": "28784ec4-fba5-4a3b-ac0d-22bc59453495",
+            "model": "a6232c28-276c-4057-9627-e91430e9692b",
+            "audio": "f6166125-e685-4140-a303-ec104e173a24"
           },
-          "originalRegistrationCount": 0
+          "originalRegistrationCount": 1
         },
         {
-          "target": "mono",
-          "trackingFile": "image-targets/mono.json",
-          "model": "assets/Mono.glb",
-          "audio": "assets/1Mira_es_un_mono.m4a",
+          "label": "Oveja",
+          "target": "oveja",
+          "trackingFile": "image-targets/oveja.json",
+          "model": "assets/Oveja.glb",
+          "audio": "assets/1Es_una_oveja.m4a",
           "entities": {
-            "target": "1193a7ad-439a-428d-a4f8-e98b289be771",
-            "model": "b66be4bc-eeb8-4e0a-81d2-f8516af0eed9",
-            "audio": "2cec9102-0322-4a87-8604-9d1785b8c72f"
+            "target": "2489e1ff-417f-4e4a-9790-6f0e62fdda33",
+            "model": "e50927e7-103e-483a-a85c-9b81e920200b",
+            "audio": "e212dc35-d8bb-418f-94b2-6f43a93805e9"
           },
           "originalRegistrationCount": 1
         }
@@ -227,10 +102,17 @@
     },
     "cocina": {
       "label": "Cocina",
-      "implemented": false,
-      "enabledTargets": [],
+      "implemented": true,
+      "enabledTargets": [
+        "pan",
+        "huevo",
+        "leche",
+        "cuchara",
+        "plato"
+      ],
       "cards": [
         {
+          "label": "Pan",
           "target": "pan",
           "trackingFile": "image-targets/pan.json",
           "model": "assets/Pan.glb",
@@ -243,6 +125,7 @@
           "originalRegistrationCount": 1
         },
         {
+          "label": "Huevo",
           "target": "huevo",
           "trackingFile": "image-targets/huevo.json",
           "model": "assets/Huevo.glb",
@@ -255,6 +138,7 @@
           "originalRegistrationCount": 1
         },
         {
+          "label": "Leche",
           "target": "leche",
           "trackingFile": "image-targets/leche.json",
           "model": "assets/Leche.glb",
@@ -267,6 +151,7 @@
           "originalRegistrationCount": 1
         },
         {
+          "label": "Cuchara",
           "target": "cuchara",
           "trackingFile": "image-targets/cuchara.json",
           "model": "assets/Cuchara.glb",
@@ -279,6 +164,7 @@
           "originalRegistrationCount": 1
         },
         {
+          "label": "Plato",
           "target": "plato",
           "trackingFile": "image-targets/plato.json",
           "model": "assets/Plato.glb",
@@ -289,255 +175,22 @@
             "audio": "698aaaad-0795-452e-9668-8251acc1db0f"
           },
           "originalRegistrationCount": 1
-        },
-        {
-          "target": "locoto",
-          "trackingFile": "image-targets/locoto.json",
-          "model": "assets/Locoto.glb",
-          "audio": "assets/2Mira_es_un_locoto.m4a",
-          "entities": {
-            "target": "7b113dc5-c098-4897-875b-f22f1ea8f2cd",
-            "model": "cd50bbca-12f0-4c36-a2c6-4a430118d37a",
-            "audio": "0a3588d8-3f2c-4aa6-beb7-d90352592bbe"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "papa",
-          "trackingFile": "image-targets/papa.json",
-          "model": "assets/Papa.glb",
-          "audio": "assets/4Mira_es_una_papa.m4a",
-          "entities": {
-            "target": "101b1ab8-2f93-4548-b844-97d2819c5ed7",
-            "model": "9d639eee-54cb-4a2d-984b-e9bbeae21b67",
-            "audio": "111f0bd1-b564-42d5-ac86-f15ec0191db5"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "maiz",
-          "trackingFile": "image-targets/maiz.json",
-          "model": "assets/Choclo.glb",
-          "audio": "assets/2Mira_es_Maiz.m4a",
-          "entities": {
-            "target": "317ad6a9-57b5-4ff0-8002-60a4afce9c0a",
-            "model": "057dbc48-1976-4b39-a0fa-83ea5c110b60",
-            "audio": "4fbb3f2d-a80d-438b-8405-e28c235e84bf"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "carne",
-          "trackingFile": "image-targets/carne.json",
-          "model": "assets/Carne.glb",
-          "audio": "assets/2Carne.m4a",
-          "entities": {
-            "target": "2da7e943-8910-43ad-b5d9-814aa42949b2",
-            "model": "0aff18a0-8bcd-4a05-8b2f-b853ae10ada1",
-            "audio": "cc095646-9274-4f5c-a496-05b6bcbb1d20"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "sal",
-          "trackingFile": "image-targets/sal.json",
-          "model": "assets/Sal.glb",
-          "audio": "assets/2sal.ogg",
-          "entities": {
-            "target": "b4cc328e-988f-4a98-ae42-0a64f878dc36",
-            "model": "8cbc2f62-7982-45c0-ac5f-c1a7041a4069",
-            "audio": "ede0c925-dea0-4915-a21a-30bf55ab49de"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "agua",
-          "trackingFile": "image-targets/agua.json",
-          "model": "assets/Agua.glb",
-          "audio": "assets/2Es_agua.m4a",
-          "entities": {
-            "target": "594e06c9-7fdc-4443-9a70-73d6df23f1f7",
-            "model": "32b374d9-6033-4cd5-8801-78c92e07eded",
-            "audio": "2ac23305-55b1-49f2-b0ec-8e81724834e5"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "dulce",
-          "trackingFile": "image-targets/dulce.json",
-          "model": "assets/Chupete.glb",
-          "audio": "assets/2Dulce.m4a",
-          "entities": {
-            "target": "cf13b456-53dd-4436-a041-d11f3f13b723",
-            "model": "89e346be-8bfa-43dc-96ee-aab4b8c1a1d5",
-            "audio": "fe602454-b4ee-4551-bdf0-6ed40d48bccb"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "olla",
-          "trackingFile": "image-targets/olla.json",
-          "model": "assets/Olla.glb",
-          "audio": "assets/2Una_olla.m4a",
-          "entities": {
-            "target": "ef534b0b-b4d9-459c-a5f3-242d7a0eda00",
-            "model": "50abf2a1-06b9-4825-956c-48fc22b96279",
-            "audio": "e25eb70e-b4c2-46b6-8a17-88cbad386625"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "pina",
-          "trackingFile": "image-targets/pina.json",
-          "model": "assets/pina.glb",
-          "audio": "assets/2_pina.ogg",
-          "entities": {
-            "target": "025a3bbe-b2ce-48e2-b586-91c1a947fe95",
-            "model": "995c35ee-137c-4c7b-9dc7-2a24b92a93d0",
-            "audio": "7c666baa-53c9-463b-aeaf-55e6fbc35046"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "chuno",
-          "trackingFile": "image-targets/chuno.json",
-          "model": "assets/Chuo.glb",
-          "audio": "assets/2Es_chuno.m4a",
-          "entities": {
-            "target": "d9c782fc-7c0a-4339-9ce6-a55eb59216cc",
-            "model": "6dd364ce-2a4f-426c-8d8c-f3408b34c57b",
-            "audio": "b184d145-766c-45be-afab-c0224a3e66d1"
-          },
-          "originalRegistrationCount": 1
         }
       ]
     },
     "colores": {
       "label": "Colores",
-      "implemented": false,
-      "enabledTargets": [],
+      "implemented": true,
+      "enabledTargets": [
+        "rojo",
+        "azul",
+        "amarrilo",
+        "verde",
+        "arcoiris"
+      ],
       "cards": [
         {
-          "target": "azul",
-          "trackingFile": "image-targets/azul.json",
-          "model": "assets/Color_azul.glb",
-          "audio": "assets/3_azul.ogg",
-          "entities": {
-            "target": "f1675c22-bf8f-4e19-aaba-e0bff237f898",
-            "model": "78faafe1-43c4-42a3-8ac1-2818eb944aa1",
-            "audio": "1b7b5a74-e92c-4506-b4ca-6213089ba9f2"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "amarrilo",
-          "trackingFile": "image-targets/amarrilo.json",
-          "model": "assets/color_amarillo.glb",
-          "audio": "assets/3Color_amarillo_.m4a",
-          "entities": {
-            "target": "3bd2d926-3c0a-4057-ad16-b4ef7806f301",
-            "model": "eb64383e-14bc-418a-bb92-d654ccf082d5",
-            "audio": "03b643c7-22f0-4ae4-ae93-d78edc4e6565"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "verde",
-          "trackingFile": "image-targets/verde.json",
-          "model": "assets/color_verde.glb",
-          "audio": "assets/3Color_verde.m4a",
-          "entities": {
-            "target": "8accd180-a042-447f-bcfd-150ee8e27d21",
-            "model": "4ef00fc7-ee4c-4a45-8942-2a0fcbc82c31",
-            "audio": "25bb215e-a00b-40f9-847c-076f2532d250"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "negro",
-          "trackingFile": "image-targets/negro.json",
-          "model": "assets/color_negro.glb",
-          "audio": "assets/3Color_negro.m4a",
-          "entities": {
-            "target": "5d4f90f9-faba-4db0-a6bc-b093e83cc55a",
-            "model": "97f9f028-1cb7-4177-b613-386d6eab4e7a",
-            "audio": "072d14d9-b516-4a51-943e-bb01dbbd2125"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "blanco",
-          "trackingFile": "image-targets/blanco.json",
-          "model": "assets/color_blanco.glb",
-          "audio": "assets/3_blanco.ogg",
-          "entities": {
-            "target": "fd459d0f-adad-4d67-9004-19422dc9ac1a",
-            "model": "63b1a72a-c226-450a-bdb1-134727dc2164",
-            "audio": "3b61b8b4-747c-464f-9d5f-756a9f5d53d9"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "morado",
-          "trackingFile": "image-targets/morado.json",
-          "model": "assets/color_morado.glb",
-          "audio": "assets/3_morado.ogg",
-          "entities": {
-            "target": "523244ed-10b2-40be-9ed0-6bc0b113bb32",
-            "model": "5b900696-636b-4c1c-9ca3-3d5c1293e6c7",
-            "audio": "c78a34b0-a655-479e-8f4f-e12700772636"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "cafe o marrón",
-          "trackingFile": "image-targets/cafe o marrón.json",
-          "model": "assets/color_cafe.glb",
-          "audio": "assets/3cafe_o_marrn.ogg",
-          "entities": {
-            "target": "608ad618-17cb-443a-8293-e9dc4cd3ff36",
-            "model": "d0833840-88be-47b4-829d-5095ece2b739",
-            "audio": "f7b007b7-f99f-4de3-8594-fe605e787917"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "plomo o gris",
-          "trackingFile": "image-targets/plomo o gris.json",
-          "model": "assets/color_plomo.glb",
-          "audio": "assets/3El_color_plomo_o_gris.m4a",
-          "entities": {
-            "target": "40d5f54b-8e3c-426e-b190-98ac089c31ca",
-            "model": "d30b9647-3049-4230-a23f-e2a70e4a880b",
-            "audio": "2db3a039-0822-4cf7-b9e6-7c93cae8542c"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "rosado",
-          "trackingFile": "image-targets/rosado.json",
-          "model": "assets/color_rosado.glb",
-          "audio": "assets/3_rosado.ogg",
-          "entities": {
-            "target": "b0233e00-53a9-4070-8372-3b907e41c53c",
-            "model": "1ee885bc-af74-433b-a055-26fe0353adb0",
-            "audio": "f256a672-04c3-4a7f-bd69-328fcc2d04ae"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "anaranjado",
-          "trackingFile": "image-targets/anaranjado.json",
-          "model": "assets/color_naranja.glb",
-          "audio": "assets/3Color_anaranjado_.m4a",
-          "entities": {
-            "target": "cc5398b6-e7fc-42f6-81ed-ba4e283f0898",
-            "model": "85f308f4-2771-4446-a43b-96b1820cb155",
-            "audio": "3ce5bc7e-a3fa-4f96-a737-79e1831e44e0"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
+          "label": "Rojo",
           "target": "rojo",
           "trackingFile": "image-targets/rojo.json",
           "model": "assets/color_rojo_.glb",
@@ -550,30 +203,46 @@
           "originalRegistrationCount": 1
         },
         {
-          "target": "celeste",
-          "trackingFile": "image-targets/celeste.json",
-          "model": "assets/color_celeste.glb",
-          "audio": "assets/3celeste.ogg",
+          "label": "Azul",
+          "target": "azul",
+          "trackingFile": "image-targets/azul.json",
+          "model": "assets/Color_azul.glb",
+          "audio": "assets/3_azul.ogg",
           "entities": {
-            "target": "55ce8b3b-ebc5-4827-bdcb-7ac1cc861d61",
-            "model": "819b8cbb-a7cc-44a5-b5bb-6ffdfdb8c58c",
-            "audio": "ee78b7b1-2dd1-4353-9131-da9a98e99974"
+            "target": "f1675c22-bf8f-4e19-aaba-e0bff237f898",
+            "model": "78faafe1-43c4-42a3-8ac1-2818eb944aa1",
+            "audio": "1b7b5a74-e92c-4506-b4ca-6213089ba9f2"
           },
           "originalRegistrationCount": 1
         },
         {
-          "target": "violeta",
-          "trackingFile": "image-targets/violeta.json",
-          "model": "assets/color_violeta.glb",
-          "audio": "assets/2violeta.ogg",
+          "label": "Amarillo",
+          "target": "amarrilo",
+          "trackingFile": "image-targets/amarrilo.json",
+          "model": "assets/color_amarillo.glb",
+          "audio": "assets/3Color_amarillo_.m4a",
           "entities": {
-            "target": "9d6fb1d0-8791-4df7-a0f3-caac841dbf6c",
-            "model": "74e057b1-ac3c-453c-b0aa-10298976fa09",
-            "audio": "afe3ac68-0b2a-4d65-baf0-22c4ebe3dcc6"
+            "target": "3bd2d926-3c0a-4057-ad16-b4ef7806f301",
+            "model": "eb64383e-14bc-418a-bb92-d654ccf082d5",
+            "audio": "03b643c7-22f0-4ae4-ae93-d78edc4e6565"
           },
           "originalRegistrationCount": 1
         },
         {
+          "label": "Verde",
+          "target": "verde",
+          "trackingFile": "image-targets/verde.json",
+          "model": "assets/color_verde.glb",
+          "audio": "assets/3Color_verde.m4a",
+          "entities": {
+            "target": "8accd180-a042-447f-bcfd-150ee8e27d21",
+            "model": "4ef00fc7-ee4c-4a45-8942-2a0fcbc82c31",
+            "audio": "25bb215e-a00b-40f9-847c-076f2532d250"
+          },
+          "originalRegistrationCount": 1
+        },
+        {
+          "label": "Arcoíris",
           "target": "arcoiris",
           "trackingFile": "image-targets/arcoiris.json",
           "model": "assets/arcoiris.glb",
@@ -584,87 +253,22 @@
             "audio": "b61e8a8d-5244-4d67-a187-e8ddd7ca9372"
           },
           "originalRegistrationCount": 1
-        },
-        {
-          "target": "color",
-          "trackingFile": "image-targets/color.json",
-          "model": "assets/paleta_de_colores.glb",
-          "audio": "assets/color.ogg",
-          "entities": {
-            "target": "2000bfaf-8e95-4d0d-a3c5-57ada08179a1",
-            "model": "e0cf167d-80e1-413f-b7c5-4633c0418be7",
-            "audio": "abd399d2-5e54-46a9-b483-5b9a521f0fd7"
-          },
-          "originalRegistrationCount": 2
         }
       ]
     },
     "familia": {
-      "label": "Familia y buenos modales",
-      "implemented": false,
-      "enabledTargets": [],
+      "label": "Familia",
+      "implemented": true,
+      "enabledTargets": [
+        "papá",
+        "mamá",
+        "hijo",
+        "hija",
+        "familia"
+      ],
       "cards": [
         {
-          "target": "hijo",
-          "trackingFile": "image-targets/hijo.json",
-          "model": "assets/hijo.glb",
-          "audio": "assets/4Hijo.m4a",
-          "entities": {
-            "target": "7c4b6492-b40b-4596-9f86-5fa51e3db552",
-            "model": "4da2aa36-cc3e-4fb4-b4c5-c12c6fc92dbc",
-            "audio": "41978492-6f94-4b3a-be4e-fcb6773c20bd"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "hija",
-          "trackingFile": "image-targets/hija.json",
-          "model": "assets/Hija.glb",
-          "audio": "assets/4Hija.m4a",
-          "entities": {
-            "target": "b8de9278-925c-4dbd-9588-c1a7f365e418",
-            "model": "8d06a926-96c9-453b-9308-6a99c0774713",
-            "audio": "4dcfe744-402f-4c5f-8c3a-393957d22293"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "buenos dias",
-          "trackingFile": "image-targets/buenos dias.json",
-          "model": "assets/bueno_dias.glb",
-          "audio": "assets/4_buenos_dias.ogg",
-          "entities": {
-            "target": "337edaf3-e5fb-4bfc-9a6a-365d25f32264",
-            "model": "ef363869-06a4-43e1-9e46-8930b2928628",
-            "audio": "9d8c5e3e-ab35-4603-ab16-8b159f03e6a0"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "buenas tardes",
-          "trackingFile": "image-targets/buenas tardes.json",
-          "model": "assets/buenas_tardes.glb",
-          "audio": "assets/2Buenas_tardes.m4a",
-          "entities": {
-            "target": "e3d8ae77-2b42-4413-88cc-1b247add391c",
-            "model": "75e31651-74db-4314-ab89-d042b00651d3",
-            "audio": "2d685d6b-db63-4841-bf64-ec6949f1eaea"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "gracias",
-          "trackingFile": "image-targets/gracias.json",
-          "model": "assets/Gracias.glb",
-          "audio": "assets/4Gracias.m4a",
-          "entities": {
-            "target": "dd6deea0-2bef-4b4b-85d4-29b948ef5639",
-            "model": "3de17ae0-9a23-4bf3-9981-7bfcd0f9d494",
-            "audio": "ac3c3b4f-0527-4ab3-8799-b15cc40c869d"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
+          "label": "Papá",
           "target": "papá",
           "trackingFile": "image-targets/papá.json",
           "model": "assets/Pap.glb",
@@ -677,6 +281,7 @@
           "originalRegistrationCount": 1
         },
         {
+          "label": "Mamá",
           "target": "mamá",
           "trackingFile": "image-targets/mamá.json",
           "model": "assets/Mam.glb",
@@ -689,18 +294,33 @@
           "originalRegistrationCount": 1
         },
         {
-          "target": "bebé",
-          "trackingFile": "image-targets/bebé.json",
-          "model": "assets/Beb.glb",
-          "audio": "assets/4Bebe.m4a",
+          "label": "Hijo",
+          "target": "hijo",
+          "trackingFile": "image-targets/hijo.json",
+          "model": "assets/hijo.glb",
+          "audio": "assets/4Hijo.m4a",
           "entities": {
-            "target": "cd9153c8-2fd1-48bd-8ab5-7dddd01ff42b",
-            "model": "adc8e211-969e-42d0-a80f-4ab22a702869",
-            "audio": "130a20db-8774-48c8-a741-4be0a9972152"
+            "target": "7c4b6492-b40b-4596-9f86-5fa51e3db552",
+            "model": "4da2aa36-cc3e-4fb4-b4c5-c12c6fc92dbc",
+            "audio": "41978492-6f94-4b3a-be4e-fcb6773c20bd"
           },
           "originalRegistrationCount": 1
         },
         {
+          "label": "Hija",
+          "target": "hija",
+          "trackingFile": "image-targets/hija.json",
+          "model": "assets/Hija.glb",
+          "audio": "assets/4Hija.m4a",
+          "entities": {
+            "target": "b8de9278-925c-4dbd-9588-c1a7f365e418",
+            "model": "8d06a926-96c9-453b-9308-6a99c0774713",
+            "audio": "4dcfe744-402f-4c5f-8c3a-393957d22293"
+          },
+          "originalRegistrationCount": 1
+        },
+        {
+          "label": "Familia",
           "target": "familia",
           "trackingFile": "image-targets/familia.json",
           "model": "assets/Familia.glb",
@@ -711,80 +331,9 @@
             "audio": "990387a1-291e-4d43-9913-eab66990c9cd"
           },
           "originalRegistrationCount": 1
-        },
-        {
-          "target": "esperame por favor",
-          "trackingFile": "image-targets/esperame por favor.json",
-          "model": "assets/Esperame_por_favor.glb",
-          "audio": "assets/4_esperame_por_favor.ogg",
-          "entities": {
-            "target": "96182653-b8d6-4090-8e96-a306da2a5ad7",
-            "model": "46f11190-af3b-434e-a78e-c002652f5650",
-            "audio": "960cdc1d-fcde-4cfe-bea8-5401a4e07558"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "buenas noches",
-          "trackingFile": "image-targets/buenas noches.json",
-          "model": "assets/buenas_noches.glb",
-          "audio": "assets/4Buenas_noches.m4a",
-          "entities": {
-            "target": "218271eb-3937-4376-acee-5d086bd67855",
-            "model": "d9985a3b-0df3-43ae-b72d-b1d6df039514",
-            "audio": "0167ff2c-d6b8-4dd1-8b43-0615423e0f61"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "hasta luego",
-          "trackingFile": "image-targets/hasta luego.json",
-          "model": "assets/hastaluego.glb",
-          "audio": "assets/4_hasta_luego.ogg",
-          "entities": {
-            "target": "bc4d50a0-9ff8-4474-8f85-756dd7a056cc",
-            "model": "4cdb157b-9412-45be-a4f4-b76922b84286",
-            "audio": "1bd7f1d9-9dd3-4d19-9bd8-3b8ba67a8356"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "perdon",
-          "trackingFile": "image-targets/perdon.json",
-          "model": "assets/hasta_luego.glb",
-          "audio": "assets/4Perdon.m4a",
-          "entities": {
-            "target": "a30adc42-2086-470f-b5fa-3b152d5b0ab2",
-            "model": "0578492f-105a-4878-acc3-a02a3c3bfabf",
-            "audio": "2b415929-572f-4a0e-ab83-85d63ea01b6b"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "abuelo",
-          "trackingFile": "image-targets/abuelo.json",
-          "model": "assets/abuelo.glb",
-          "audio": "assets/4_abuelo.ogg",
-          "entities": {
-            "target": "439c29f6-be8c-4b74-bcf6-639ee32bef0a",
-            "model": "756c6250-40cf-428e-8494-8fd6730fa7ee",
-            "audio": "e1b7881a-da40-42a6-b16f-fa95b2d07101"
-          },
-          "originalRegistrationCount": 1
-        },
-        {
-          "target": "abuela",
-          "trackingFile": "image-targets/abuela.json",
-          "model": "assets/abuela.glb",
-          "audio": "assets/4_Abuela.m4a",
-          "entities": {
-            "target": "7502ddac-fa75-4c82-9d58-d5c5c34debc2",
-            "model": "9fb61532-fad9-4831-a48f-9cf51e16e204",
-            "audio": "6cee6412-b5ab-47ce-adaf-c2c031cbd46b"
-          },
-          "originalRegistrationCount": 1
         }
       ]
     }
-  }
+  },
+  "selectionApproved": true
 }
