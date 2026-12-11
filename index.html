@@ -4,818 +4,59 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Kusi - Juego de Mesa en Quechua</title>
-  
-  <!-- Tipografías oficiales: Fredoka (Títulos) y Quicksand (Lectura) -->
+  <link rel="icon" type="image/png" href="./landing/images/logo_kusi.png">
+
+  <!-- Tipografía oficial de lectura: Nunito (Google Fonts) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
-  
-  <style>
-    /* ================= PALETA DE COLORES ================= */
-    :root {
-      --color-primary-blue: #383188;
-      --color-purple: #5e378d;
-      --color-pink: #e83085;
-      --color-orange: #f59b10;
-      --color-cyan: #55c3eb;
-      --color-green: #9ec758;
-      --font-display: 'Fredoka', cursive, sans-serif;
-      --font-body: 'Quicksand', sans-serif;
-    }
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: var(--font-body);
-      background-color: var(--color-primary-blue);
-      color: #ffffff;
-      overflow-x: hidden;
-    }
-
-    /* ================= 1. MENÚ SUPERIOR ================= */
-    .navbar {
-      background-color: var(--color-primary-blue);
-      padding: 16px 40px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.28);
-    }
-
-    .brand-logo {
-      display: flex;
-      align-items: center;
-      text-decoration: none;
-      height: 52px;
-    }
-
-    .brand-logo img {
-      height: 52px;
-      object-fit: contain;
-      transition: transform 0.25s ease;
-    }
-
-    .brand-logo:hover img,
-    .brand-logo:hover svg {
-      transform: scale(1.06) rotate(-2deg);
-    }
-
-    /* Logo Vectorial SVG Nativo (Garantiza visualización 100% sin archivos externos) */
-    .svg-kusi-logo {
-      height: 52px;
-      width: auto;
-      transition: transform 0.25s ease;
-      filter: drop-shadow(0 2px 6px rgba(0,0,0,0.25));
-    }
-
-    .nav-buttons {
-      display: flex;
-      gap: 16px;
-      align-items: center;
-    }
-
-    .btn-nav {
-      font-family: var(--font-display);
-      font-size: 1.05rem;
-      font-weight: 600;
-      padding: 10px 24px;
-      border-radius: 999px;
-      text-decoration: none;
-      transition: all 0.25s ease;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: none;
-      cursor: pointer;
-    }
-
-    .btn-pink {
-      background-color: var(--color-pink);
-      color: #ffffff;
-      box-shadow: 0 4px 14px rgba(232, 48, 133, 0.4);
-    }
-
-    .btn-pink:hover {
-      background-color: #f73f95;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(232, 48, 133, 0.6);
-    }
-
-    .btn-green {
-      background-color: var(--color-green);
-      color: #ffffff;
-      box-shadow: 0 4px 14px rgba(158, 199, 88, 0.4);
-    }
-
-    .btn-green:hover {
-      background-color: #aee05b;
-      transform: translateY(-2px);
-      box-shadow: 0 6px 18px rgba(158, 199, 88, 0.6);
-    }
-
-    /* ================= HEADER / HERO: KUSI ================= */
-    .hero-section {
-      background: linear-gradient(180deg, var(--color-pink) 0%, #aa2f8c 22%, var(--color-purple) 55%, #3c3289 85%, var(--color-primary-blue) 100%);
-      padding: 40px 24px 80px 24px;
-      position: relative;
-    }
-
-    .hero-container {
-      max-width: 1100px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      align-items: center;
-      gap: 30px;
-      min-height: 480px;
-    }
-
-    .hero-text {
-      padding-right: 20px;
-    }
-
-    .hero-title {
-      font-family: var(--font-display);
-      font-size: 3.4rem;
-      line-height: 1.14;
-      font-weight: 700;
-      color: #ffffff;
-      margin-bottom: 24px;
-      letter-spacing: -0.5px;
-      text-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
-    }
-
-    .hero-description {
-      font-size: 1.18rem;
-      line-height: 1.6;
-      color: #fce8f2;
-      font-weight: 600;
-      max-width: 530px;
-    }
-
-    .hero-llama-wrapper {
-      position: relative;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    /* Halo celeste brillante de Kusi */
-    .llama-glow {
-      position: absolute;
-      width: 400px;
-      height: 400px;
-      background: radial-gradient(circle, rgba(85, 195, 235, 0.65) 0%, rgba(85, 195, 235, 0.25) 50%, rgba(85, 195, 235, 0) 75%);
-      border-radius: 50%;
-      z-index: 1;
-      animation: pulseGlow 4s ease-in-out infinite alternate;
-    }
-
-    @keyframes pulseGlow {
-      0% { transform: scale(0.95); opacity: 0.75; }
-      100% { transform: scale(1.1); opacity: 1; }
-    }
-
-    .hero-llama-img {
-      position: relative;
-      z-index: 2;
-      max-height: 520px;
-      max-width: 100%;
-      width: auto;
-      object-fit: contain;
-      filter: drop-shadow(0 15px 35px rgba(0, 0, 0, 0.38));
-      animation: gentleFloat 5s ease-in-out infinite alternate;
-      border-radius: 24px;
-    }
-
-    @keyframes gentleFloat {
-      0% { transform: translateY(0px); }
-      100% { transform: translateY(-12px); }
-    }
-
-    /* ================= MAIN CONTAINER ================= */
-    .main-content {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 0 20px 90px 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 75px;
-    }
-
-    /* ================= 2. SECCIÓN: REALIDAD AUMENTADA ================= */
-    .ar-card {
-      background: #ffffff;
-      border-radius: 36px;
-      padding: 48px 52px;
-      color: var(--color-primary-blue);
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      align-items: center;
-      gap: 40px;
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
-    }
-
-    .ar-info h2 {
-      font-family: var(--font-display);
-      font-size: 2.3rem;
-      line-height: 1.18;
-      font-weight: 700;
-      color: var(--color-pink);
-      margin-bottom: 20px;
-    }
-
-    .ar-info p {
-      font-size: 1.08rem;
-      line-height: 1.6;
-      color: #4b448a;
-      font-weight: 600;
-      margin-bottom: 28px;
-    }
-
-    .btn-ar-action {
-      font-family: var(--font-display);
-      font-size: 1.15rem;
-      font-weight: 600;
-      padding: 13px 32px;
-      border-radius: 999px;
-      background-color: var(--color-pink);
-      color: #ffffff;
-      border: none;
-      cursor: pointer;
-      box-shadow: 0 6px 18px rgba(232, 48, 133, 0.38);
-      transition: all 0.25s ease;
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .btn-ar-action:hover {
-      background-color: #d11e74;
-      transform: translateY(-3px) scale(1.02);
-      box-shadow: 0 8px 24px rgba(232, 48, 133, 0.55);
-    }
-
-    .ar-preview-container {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    .ar-card-mockup {
-      width: 100%;
-      max-width: 380px;
-      border-radius: 20px;
-      overflow: hidden;
-      border: 3.5px solid var(--color-pink);
-      box-shadow: 0 12px 28px rgba(232, 48, 133, 0.25);
-      transition: transform 0.3s ease;
-      margin: 0 auto;
-      background: #fff;
-    }
-
-    .ar-card-mockup:hover {
-      transform: rotate(2deg) scale(1.04);
-    }
-
-    .ar-card-mockup img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    /* ================= 3. SECCIÓN: ¿CÓMO SE JUEGA? Y DESCARGAS ================= */
-    .how-to-play-section {
-      text-align: center;
-    }
-
-    .how-header {
-      margin-bottom: 35px;
-    }
-
-    .how-header h2 {
-      font-family: var(--font-display);
-      font-size: 3.2rem;
-      font-weight: 700;
-      color: var(--color-green);
-      margin-bottom: 12px;
-      letter-spacing: -0.5px;
-    }
-
-    .how-header p {
-      font-size: 1.25rem;
-      font-weight: 600;
-      color: #e2e1f4;
-      max-width: 650px;
-      margin: 0 auto;
-      line-height: 1.5;
-    }
-
-    /* Tarjeta contenedora con borde verde Kusi */
-    .manual-download-card {
-      background: #ffffff;
-      border-radius: 36px;
-      padding: 48px;
-      color: var(--color-primary-blue);
-      border: 4px solid var(--color-green);
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
-      text-align: left;
-    }
-
-    .manual-intro-header {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-bottom: 32px;
-    }
-
-    .manual-intro-header h3 {
-      font-family: var(--font-display);
-      font-size: 2.35rem;
-      line-height: 1.15;
-      font-weight: 700;
-      color: var(--color-green);
-    }
-
-    .manual-intro-header p {
-      font-size: 1.1rem;
-      line-height: 1.6;
-      color: #4b448a;
-      font-weight: 600;
-      max-width: 850px;
-    }
-
-    /* Grid de las dos imágenes del reglamento */
-    .manual-pages-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 28px;
-      margin-bottom: 32px;
-    }
-
-    .manual-page-item {
-      background: #f8fafc;
-      border: 2px solid #e2e8f0;
-      border-radius: 20px;
-      padding: 16px;
-      transition: all 0.3s ease;
-      display: flex;
-      flex-direction: column;
-      position: relative;
-    }
-
-    .manual-page-item:hover {
-      transform: translateY(-5px);
-      border-color: var(--color-green);
-      box-shadow: 0 12px 30px rgba(158, 199, 88, 0.25);
-    }
-
-    .page-thumb-wrapper {
-      position: relative;
-      border-radius: 14px;
-      overflow: hidden;
-      cursor: pointer;
-      background: #eee;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
-    }
-
-    .page-thumb-wrapper img {
-      width: 100%;
-      height: 220px;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.4s ease;
-    }
-
-    .manual-page-item:hover .page-thumb-wrapper img {
-      transform: scale(1.04);
-    }
-
-    .page-overlay-badge {
-      position: absolute;
-      top: 12px;
-      right: 12px;
-      background: rgba(56, 49, 136, 0.88);
-      color: #ffffff;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      font-family: var(--font-display);
-      backdrop-filter: blur(4px);
-      display: flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .page-meta {
-      padding: 14px 6px 6px 6px;
-      display: flex;
-      flex-direction: column;
-      flex-grow: 1;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .page-title {
-      font-family: var(--font-display);
-      font-size: 1.25rem;
-      color: var(--color-primary-blue);
-      font-weight: 700;
-    }
-
-    .page-desc {
-      font-size: 0.92rem;
-      color: #64748b;
-      line-height: 1.45;
-      font-weight: 600;
-    }
-
-    .page-actions {
-      display: flex;
-      gap: 10px;
-      margin-top: 6px;
-    }
-
-    .btn-page-preview {
-      font-family: var(--font-display);
-      font-size: 0.95rem;
-      font-weight: 600;
-      padding: 8px 16px;
-      border-radius: 999px;
-      background-color: #e2e8f0;
-      color: var(--color-primary-blue);
-      border: none;
-      cursor: pointer;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.2s ease;
-    }
-
-    .btn-page-preview:hover {
-      background-color: #cbd5e1;
-    }
-
-    .btn-page-download {
-      font-family: var(--font-display);
-      font-size: 0.95rem;
-      font-weight: 600;
-      padding: 8px 18px;
-      border-radius: 999px;
-      background-color: var(--color-green);
-      color: #ffffff;
-      border: none;
-      cursor: pointer;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: all 0.2s ease;
-      box-shadow: 0 4px 10px rgba(158, 199, 88, 0.35);
-    }
-
-    .btn-page-download:hover {
-      background-color: #8bb348;
-      transform: translateY(-2px);
-    }
-
-    /* Barra inferior con botón principal */
-    .manual-footer-cta {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-top: 24px;
-      border-top: 2px dashed #e2e8f0;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-
-    .cta-hint {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 1rem;
-      font-weight: 600;
-      color: #64748b;
-    }
-
-    .btn-download-all {
-      font-family: var(--font-display);
-      font-size: 1.18rem;
-      font-weight: 600;
-      padding: 14px 38px;
-      border-radius: 999px;
-      background-color: var(--color-green);
-      color: #ffffff;
-      border: none;
-      cursor: pointer;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      box-shadow: 0 6px 18px rgba(158, 199, 88, 0.45);
-      transition: all 0.25s ease;
-    }
-
-    .btn-download-all:hover {
-      background-color: #8bb348;
-      transform: translateY(-3px) scale(1.02);
-      box-shadow: 0 8px 26px rgba(158, 199, 88, 0.6);
-    }
-
-    /* ================= FOOTER ================= */
-    .site-footer {
-      background-color: #2b2569;
-      background-image: linear-gradient(rgba(43,37,105,.94), rgba(43,37,105,.94)), url("./Langding page/Recurso 10.png");
-      background-size: auto, 420px auto;
-      padding: 40px 36px 30px 36px;
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    .footer-top {
-      max-width: 1100px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-bottom: 25px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .footer-links {
-      display: flex;
-      gap: 28px;
-    }
-
-    .footer-links a {
-      color: #cbd5e1;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 1.05rem;
-      transition: color 0.2s ease;
-    }
-
-    .footer-links a:hover {
-      color: var(--color-pink);
-    }
-
-    .footer-bottom {
-      max-width: 1100px;
-      margin: 20px auto 0 auto;
-      text-align: center;
-      font-size: 0.9rem;
-      color: #94a3b8;
-      font-weight: 500;
-    }
-
-    /* ================= LIGHTBOX (AMPLIAR MANUAL) ================= */
-    .lightbox-modal {
-      display: none;
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      background: rgba(10, 8, 30, 0.92);
-      backdrop-filter: blur(10px);
-      z-index: 3000;
-      justify-content: center;
-      align-items: center;
-      padding: 30px;
-    }
-
-    .lightbox-modal.active {
-      display: flex;
-    }
-
-    .lightbox-container {
-      max-width: 1200px;
-      width: 100%;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      position: relative;
-    }
-
-    .lightbox-img {
-      max-width: 100%;
-      max-height: 80vh;
-      object-fit: contain;
-      border-radius: 16px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
-      border: 3px solid rgba(255, 255, 255, 0.2);
-    }
-
-    .lightbox-toolbar {
-      margin-top: 18px;
-      display: flex;
-      gap: 16px;
-      align-items: center;
-    }
-
-    .lightbox-close {
-      position: absolute;
-      top: -45px;
-      right: 0;
-      font-size: 2.2rem;
-      color: #ffffff;
-      background: none;
-      border: none;
-      cursor: pointer;
-      line-height: 1;
-    }
-
-    /* ================= MODAL CÁMARA REALIDAD AUMENTADA ================= */
-    .modal-ar {
-      display: none;
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      background-color: rgba(14, 11, 40, 0.88);
-      backdrop-filter: blur(8px);
-      z-index: 2000;
-      justify-content: center;
-      align-items: center;
-      padding: 20px;
-    }
-
-    .modal-ar.active {
-      display: flex;
-    }
-
-    .modal-content {
-      background: #ffffff;
-      border-radius: 28px;
-      width: 100%;
-      max-width: 540px;
-      padding: 30px;
-      text-align: center;
-      color: var(--color-primary-blue);
-      position: relative;
-      animation: modalFadeIn 0.3s ease;
-    }
-
-    @keyframes modalFadeIn {
-      from { transform: scale(0.9); opacity: 0; }
-      to { transform: scale(1); opacity: 1; }
-    }
-
-    .modal-close {
-      position: absolute;
-      top: 16px;
-      right: 22px;
-      font-size: 2rem;
-      border: none;
-      background: none;
-      cursor: pointer;
-      color: #777;
-    }
-
-    .camera-viewport {
-      width: 100%;
-      height: 320px;
-      background: #111;
-      border-radius: 18px;
-      margin: 20px 0;
-      position: relative;
-      overflow: hidden;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-    }
-
-    #ar-video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .camera-overlay-target {
-      position: absolute;
-      border: 3.5px dashed var(--color-pink);
-      border-radius: 14px;
-      width: 190px;
-      height: 240px;
-      pointer-events: none;
-      animation: scanPulse 2s infinite ease-in-out;
-    }
-
-    @keyframes scanPulse {
-      0%, 100% { border-color: var(--color-pink); transform: scale(1); }
-      50% { border-color: var(--color-cyan); transform: scale(1.03); }
-    }
-
-    /* Adaptabilidad Móvil */
-    @media (max-width: 900px) {
-      .hero-container {
-        grid-template-columns: 1fr;
-        text-align: center;
-      }
-
-      .hero-text {
-        padding-right: 0;
-      }
-
-      .hero-description {
-        margin: 0 auto;
-      }
-
-      .hero-title {
-        font-size: 2.6rem;
-      }
-
-      .ar-card {
-        grid-template-columns: 1fr;
-        text-align: center;
-        padding: 35px 24px;
-      }
-
-      .manual-pages-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .manual-download-card {
-        padding: 32px 20px;
-      }
-
-      .manual-footer-cta {
-        flex-direction: column;
-        text-align: center;
-      }
-
-      .navbar {
-        padding: 14px 20px;
-      }
-
-      .btn-nav {
-        padding: 8px 16px;
-        font-size: 0.92rem;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="./landing/landing.css">
 </head>
 <body>
 
   <!-- ================= 1. MENÚ SUPERIOR ================= -->
   <header class="navbar">
     <a href="#inicio" class="brand-logo" title="Kusi">
-      <!-- Logo oficial de Kusi con SVG de respaldo -->
-      <img src="./Langding page/Recurso 12.png" 
-           alt="Kusi" 
+      <img src="./landing/images/logo_kusi.png"
+           alt="Kusi"
            onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
-      
-      <!-- LOGO VECTORIAL DE RESPALDO (100% garantizado) -->
+
+      <!-- Logo vectorial de respaldo -->
       <svg class="svg-kusi-logo" style="display:none;" viewBox="0 0 210 90" fill="none" xmlns="http://www.w3.org/2000/svg">
         <path d="M18 10 H182 A16 16 0 0 1 198 26 V64 A16 16 0 0 1 182 80 H28 A16 16 0 0 1 12 64 V26 A16 16 0 0 1 28 10 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-        <text x="24" y="62" font-family="'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#e83085">K</text>
-        <text x="68" y="62" font-family="'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#9ec758">u</text>
-        <text x="108" y="62" font-family="'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#f59b10">s</text>
-        <text x="142" y="62" font-family="'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#55c3eb">i</text>
+        <text x="24" y="62" font-family="'Butterpop', 'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#e83085">K</text>
+        <text x="68" y="62" font-family="'Butterpop', 'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#80BA27">u</text>
+        <text x="108" y="62" font-family="'Butterpop', 'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#f59b10">s</text>
+        <text x="142" y="62" font-family="'Butterpop', 'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#55c3eb">i</text>
         <path d="M35 55 Q 105 92 180 50" stroke="#e83085" stroke-width="7" stroke-linecap="round" fill="none"/>
         <path d="M174 44 Q 185 49 180 57" stroke="#e83085" stroke-width="5" stroke-linecap="round" fill="none"/>
       </svg>
     </a>
 
-    <!-- 2 botones que llevan a las secciones inferiores -->
     <nav class="nav-buttons">
-      <a href="#realidad-aumentada" class="btn-nav btn-pink">Realidad Aumentada</a>
-      <a href="#como-se-juega" class="btn-nav btn-green">¿Cómo se juega Kusi?</a>
+      <a href="#categorias" class="btn-nav btn-pink">Pronunciación</a>
+      <a href="#como-se-juega" class="btn-nav btn-green">¿Cómo se juega?</a>
     </nav>
   </header>
 
-  <!-- ================= HEADER: PRESENTACIÓN DEL JUEGO ================= -->
+  <!-- ================= 2. HEADER / HERO ================= -->
   <section class="hero-section" id="inicio">
     <div class="hero-container">
       <div class="hero-text">
-        <h1 class="hero-title">¡Ayuda a Kusi a recordar palabras en Quechua!</h1>
+        <h1 class="hero-title">Ayuda a Kusi a recordar palabras en Quechua</h1>
         <p class="hero-description">
-          Acompaña a la llamita Kusi en un emocionante recorrido por las montañas y valles andinos. 
-          Un juego de mesa interactivo lleno de retos, preguntas divertidas, cultura y cartas mágicas 
+          Acompaña a la llamita Kusi en un emocionante recorrido por las montañas y valles andinos.
+          Un juego de mesa interactivo lleno de retos, preguntas divertidas, cultura y cartas mágicas
           que cobran vida directamente en tu celular.
         </p>
       </div>
 
       <div class="hero-llama-wrapper">
         <div class="llama-glow"></div>
-        <!-- Ilustración oficial de Kusi -->
-        <img src="./Langding page/Recurso 9.png" 
-              
-             alt="Llamita Kusi con chullo andino y poncho" 
+        <img src="./landing/images/kusi_hero.png"
+
+             alt="Llamita Kusi saludando"
              class="hero-llama-img">
       </div>
     </div>
@@ -824,34 +65,84 @@
   <!-- ================= CONTENEDOR PRINCIPAL ================= -->
   <main class="main-content">
 
-    <!-- ================= 2. REALIDAD AUMENTADA ================= -->
-    <section id="realidad-aumentada" class="ar-card">
-      <div class="ar-info">
-        <h2>¡Mira a los personajes cobrar vida en tu mesa!</h2>
-        <p>
-          Con la Realidad Aumentada de Kusi, solo necesitas abrir el visor desde un celular compatible. 
-          No tienes que descargar aplicaciones pesadas: enfoca la carta y escucha la voz original en quechua 
-          mientras el personaje aparece en 3D.
-        </p>
-        <a class="btn-ar-action" href="./realidad-aumentada.html">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
-            <circle cx="12" cy="13" r="4"></circle>
-          </svg>
-          Realidad aumentada
-        </a>
+    <!-- ================= 3. SECCIÓN: REALIDAD AUMENTADA Y LOS 4 MUNDOS ================= -->
+    <section id="pronunciacion-ar" class="ar-main-card">
+      <div class="ar-top-row">
+        <div class="ar-llama-cell">
+          <img src="./landing/images/kusi_celular.png"
+
+               alt="Kusi con celular y realidad aumentada"
+               class="ar-llama-scanner">
+        </div>
+
+        <div class="ar-top-text">
+          <h2>¡Mira a los personajes cobrar vida en tu mesa!</h2>
+          <p>
+            Acompaña a la llamita Kusi en un emocionante recorrido por las montañas y valles andinos.
+            Un juego de mesa interactivo lleno de retos, preguntas divertidas, cultura y cartas mágicas
+            que cobran vida directamente en tu celular.
+          </p>
+        </div>
       </div>
 
-      <div class="ar-preview-container">
-        <div class="ar-card-mockup">
-          <!-- Vista previa de la portada oficial del reglamento -->
-          <img src="./Langding page/Recurso 11.png" 
-               alt="Portada del reglamento Kusi">
+      <!-- Recuadro interactivo de las 4 categorías / mundos 3D -->
+      <div class="ar-interactive-box" id="categorias">
+        <h3>Activa la realidad aumentada</h3>
+        <p class="category-intro">Elige una categoría y descubre sus cinco cartas con realidad aumentada.</p>
+
+        <div class="ar-worlds-grid">
+          <!-- 1. Colores -->
+          <a class="world-item" href="./ra.html?categoria=colores" aria-describedby="colores-status">
+            <span class="world-stage-thumb">
+              <img src="./landing/images/cat_colore.png"
+                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                   alt="Categoría Colores">
+              <span class="world-diorama-fallback" style="display:none; background:#dff6ff;">🎨</span>
+            </span>
+            <span class="btn-world-pill pill-colores">Colores</span>
+            <span class="world-status" id="colores-status">Abrir RA · 5 cartas disponibles</span>
+          </a>
+
+          <!-- 2. Cocina -->
+          <a class="world-item" href="./ra.html?categoria=cocina" aria-describedby="cocina-status">
+            <span class="world-stage-thumb">
+              <img src="./landing/images/cat_cocina.png"
+                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                   alt="Categoría Cocina">
+              <span class="world-diorama-fallback" style="display:none; background:#ffe4f1;">🍲</span>
+            </span>
+            <span class="btn-world-pill pill-cocina">Cocina</span>
+            <span class="world-status" id="cocina-status">Abrir RA · 5 cartas disponibles</span>
+          </a>
+
+          <!-- 3. Granja -->
+          <a class="world-item" href="./ra.html?categoria=granja" aria-describedby="granja-status">
+            <span class="world-stage-thumb">
+              <img src="./landing/images/cat_granja.png"
+                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                   alt="Categoría Granja">
+              <span class="world-diorama-fallback" style="display:none; background:#ecf9db;">🚜</span>
+            </span>
+            <span class="btn-world-pill pill-granja">Granja</span>
+            <span class="world-status" id="granja-status">Abrir RA · 5 cartas disponibles</span>
+          </a>
+
+          <!-- 4. Familia -->
+          <a class="world-item" href="./ra.html?categoria=familia" aria-describedby="familia-status">
+            <span class="world-stage-thumb">
+              <img src="./landing/images/cat_familia.png"
+                   onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                   alt="Categoría Familia">
+              <span class="world-diorama-fallback" style="display:none; background:#efe9f8;">🏡</span>
+            </span>
+            <span class="btn-world-pill pill-familia">Familia</span>
+            <span class="world-status" id="familia-status">Abrir RA · 5 cartas disponibles</span>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- ================= 3. ¿CÓMO SE JUEGA? Y DESCARGA ================= -->
+    <!-- ================= 4. SECCIÓN: ¿CÓMO SE JUEGA KUSI? ================= -->
     <section id="como-se-juega" class="how-to-play-section">
       <div class="how-header">
         <h2>¿Cómo se juega Kusi?</h2>
@@ -859,107 +150,92 @@
       </div>
 
       <div class="manual-download-card">
-        <div class="manual-intro-header">
-          <h3>Conoce el reglamento de Kusi</h3>
+        <button type="button" class="manual-cover-box" data-open-manual aria-label="Ver y descargar el reglamento de Kusi">
+          <img src="./landing/images/reglamento_portada.png"
+
+               alt="Reglamento Yachachiy de Kusi"
+               class="manual-cover-img">
+        </button>
+
+        <div class="manual-info">
+          <h3>Descarga el Manual Completo de Instrucciones</h3>
           <p>
-            Explora la portada del reglamento de Kusi. Cuando estén disponibles las páginas interiores, también podrás consultarlas y descargarlas aquí.
+            Obtén el reglamento oficial ilustrado a todo color, con letra grande y fácil de entender,
+            la guía pedagógica para padres y profesores, y un tablero de muestra para imprimir en casa.
           </p>
+          <button type="button" class="btn-download-action" data-open-manual>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Descárgalo
+          </button>
         </div>
-
-        <!-- Portada disponible del reglamento -->
-        <div class="manual-pages-grid" style="grid-template-columns:minmax(0, 460px);justify-content:center;">
-          <div class="manual-page-item">
-            <div class="page-thumb-wrapper" onclick="openLightbox('./Langding page/Recurso 11.png', 'Portada del reglamento Kusi')">
-              <span class="page-overlay-badge">Ampliar</span>
-              <img src="./Langding page/Recurso 11.png" alt="Portada del reglamento de Kusi" style="height:320px;object-fit:contain;">
-            </div>
-            <div class="page-meta">
-              <div>
-                <h4 class="page-title">Portada del reglamento</h4>
-                <p class="page-desc">Disponible para visualizar y descargar. Las páginas con las reglas completas todavía no se han incorporado.</p>
-              </div>
-              <div class="page-actions">
-                <button class="btn-page-preview" onclick="openLightbox('./Langding page/Recurso 11.png', 'Portada del reglamento Kusi')">Ver grande</button>
-                <a class="btn-page-download" href="./Langding page/Recurso 11.png" download="Kusi_Portada_Reglamento.png">Descargar portada</a>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="manual-footer-cta">
-          <div class="cta-hint">Próximamente: reglamento completo y guía de juego.</div>
-        </div>
-
       </div>
     </section>
 
   </main>
 
-  <!-- ================= PIE DE PÁGINA ================= -->
+  <!-- ================= 5. FOOTER ================= -->
   <footer class="site-footer">
     <div class="footer-top">
       <a href="#inicio" class="brand-logo" title="Kusi">
-        <img src="./Langding page/Recurso 12.png" 
-             alt="Kusi" 
+        <img src="./landing/images/logo_kusi.png"
+             alt="Kusi"
              onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
         <svg class="svg-kusi-logo" style="display:none;" viewBox="0 0 210 90" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M18 10 H182 A16 16 0 0 1 198 26 V64 A16 16 0 0 1 182 80 H28 A16 16 0 0 1 12 64 V26 A16 16 0 0 1 28 10 Z" fill="#ffffff" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
-          <text x="24" y="62" font-family="'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#e83085">K</text>
-          <text x="68" y="62" font-family="'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#9ec758">u</text>
-          <text x="108" y="62" font-family="'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#f59b10">s</text>
-          <text x="142" y="62" font-family="'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#55c3eb">i</text>
+          <text x="24" y="62" font-family="'Butterpop', 'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#e83085">K</text>
+          <text x="68" y="62" font-family="'Butterpop', 'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#80BA27">u</text>
+          <text x="108" y="62" font-family="'Butterpop', 'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#f59b10">s</text>
+          <text x="142" y="62" font-family="'Butterpop', 'Fredoka', sans-serif" font-weight="700" font-size="54" fill="#55c3eb">i</text>
           <path d="M35 55 Q 105 92 180 50" stroke="#e83085" stroke-width="7" stroke-linecap="round" fill="none"/>
           <path d="M174 44 Q 185 49 180 57" stroke="#e83085" stroke-width="5" stroke-linecap="round" fill="none"/>
         </svg>
       </a>
+
       <div class="footer-links">
-        <a href="#realidad-aumentada">Realidad Aumentada</a>
+        <a href="#categorias">Pronunciación</a>
         <a href="#como-se-juega">¿Cómo se juega?</a>
       </div>
     </div>
+
     <div class="footer-bottom">
       <p>© 2026 KUSI - El Juego de Mesa de la Llamita Andina. Diseñado con amor para niñas y niños de 6 a 8 años.</p>
     </div>
   </footer>
 
-  <!-- ================= MODAL LIGHTBOX PARA VISUALIZAR MANUAL EN GRANDE ================= -->
-  <div id="lightboxModal" class="lightbox-modal">
-    <div class="lightbox-container">
-      <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
-      <img id="lightboxImage" src="" alt="Manual Ampliado" class="lightbox-img">
-      <div class="lightbox-toolbar">
-        <a id="lightboxDownloadBtn" href="" download class="btn-download-all" style="font-size: 1rem; padding: 10px 24px;">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-          Descargar esta página
-        </a>
+  <!-- ================= VISTA PREVIA Y DESCARGA DEL MANUAL ================= -->
+  <dialog id="downloadModal" class="kusi-dialog manual-dialog" aria-labelledby="manual-title" aria-describedby="manual-description">
+    <div class="modal-content">
+      <button type="button" class="modal-close" data-close-dialog aria-label="Cerrar el reglamento" autofocus>&times;</button>
+      <h3 id="manual-title" class="manual-modal-title">Descarga el Reglamento Oficial</h3>
+      <p id="manual-description">Consulta las dos partes del manual o guárdalas en tu dispositivo.</p>
+      <div class="download-modal-options">
+        <div class="manual-part">
+          <a class="manual-preview" href="./landing/manuales/manual_parte1.jpeg" target="_blank" rel="noopener">
+            <img src="./landing/manuales/manual_parte1.jpeg" alt="Vista previa de la primera parte del manual de Kusi" loading="lazy">
+            <span>Ver parte 1 en grande ↗</span>
+          </a>
+          <a href="./landing/manuales/manual_parte1.jpeg" download="Kusi_Manual_Parte1.jpeg" class="btn-manual-choice">
+            <span><strong>Parte 1</strong></span><span>⬇ Descargar</span>
+          </a>
+        </div>
+        <div class="manual-part">
+          <a class="manual-preview" href="./landing/manuales/manual_parte2.jpeg" target="_blank" rel="noopener">
+            <img src="./landing/manuales/manual_parte2.jpeg" alt="Vista previa de la segunda parte del manual de Kusi" loading="lazy">
+            <span>Ver parte 2 en grande ↗</span>
+          </a>
+          <a href="./landing/manuales/manual_parte2.jpeg" download="Kusi_Manual_Parte2.jpeg" class="btn-manual-choice">
+            <span><strong>Parte 2</strong></span><span>⬇ Descargar</span>
+          </a>
+        </div>
       </div>
+      <button type="button" id="download-both" class="btn-nav btn-green">Descargar Ambos Archivos</button>
+      <p class="download-note" id="download-status" role="status">Si tu navegador limita las descargas múltiples, utiliza los enlaces de cada parte.</p>
     </div>
-  </div>
-
-  <!-- ================= SCRIPTS ================= -->
-  <script>
-    /* Control de Lightbox (Zoom de las imágenes del manual) */
-    function openLightbox(src, title) {
-      const modal = document.getElementById('lightboxModal');
-      const img = document.getElementById('lightboxImage');
-      const dlBtn = document.getElementById('lightboxDownloadBtn');
-      img.src = src;
-      img.alt = title;
-      dlBtn.href = src;
-      dlBtn.download = src.split('/').pop();
-      modal.classList.add('active');
-    }
-
-    function closeLightbox() {
-      document.getElementById('lightboxModal').classList.remove('active');
-    }
-
-    /* Cerrar modales haciendo click fuera */
-    window.onclick = function(event) {
-      const lightboxModal = document.getElementById('lightboxModal');
-      if (event.target === lightboxModal) {
-        closeLightbox();
-      }
-    }
-  </script>
+  </dialog>
+  <script src="./landing/landing.js" defer></script>
 </body>
 </html>

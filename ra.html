@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kusi · Realidad aumentada</title>
+  <link rel="icon" type="image/png" href="./landing/images/logo_kusi.png">
+  <link rel="stylesheet" href="./ra/styles.css">
+  <script type="module" src="./ra/app.mjs"></script>
+</head>
+<body>
+  <header class="viewer-header">
+    <a class="back-link" href="./index.html#categorias">← Volver a las categorías</a>
+    <div class="status-panel">
+      <h1 id="category-title">Realidad aumentada</h1>
+      <p id="status" role="status" aria-live="polite">Preparando realidad aumentada. Por favor, espera un momento.</p>
+      <p id="instructions">Mantén la carta bien iluminada y dentro de la cámara.</p>
+    </div>
+  </header>
+  <footer class="viewer-controls">
+    <p id="audio-status" role="status"></p>
+    <button id="sound" type="button" aria-pressed="false" disabled>Activar audio</button>
+  </footer>
+  <noscript>Activa JavaScript para utilizar esta experiencia. Puedes regresar a la página principal con el enlace superior.</noscript>
+</body>
+</html>

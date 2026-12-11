@@ -1,0 +1,1985 @@
+{
+  "objects": {
+    "47699d9e-18a5-4f88-a4f9-b8be92e8f74a": {
+      "components": {},
+      "geometry": null,
+      "id": "47699d9e-18a5-4f88-a4f9-b8be92e8f74a",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Ambient Light",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "order": 0.4038940050501252
+    },
+    "a608ddd9-9379-464d-966f-5d8d8674c83c": {
+      "camera": {
+        "type": "perspective",
+        "xr": {
+          "desktop": "disabled",
+          "xrCameraType": "world",
+          "headset": "disabled",
+          "phone": "AR"
+        }
+      },
+      "components": {},
+      "geometry": null,
+      "id": "a608ddd9-9379-464d-966f-5d8d8674c83c",
+      "material": null,
+      "name": "Camera",
+      "position": [
+        0,
+        2,
+        3
+      ],
+      "rotation": [
+        0.0004436887233141012,
+        0.9659425615285845,
+        -0.25875089860082223,
+        0.0016563336561801576
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "order": 1.0308214152219775
+    },
+    "ac1989e3-3b71-49e2-a05f-e682aeb18c36": {
+      "components": {},
+      "geometry": null,
+      "id": "ac1989e3-3b71-49e2-a05f-e682aeb18c36",
+      "light": {
+        "intensity": 1,
+        "type": "directional"
+      },
+      "material": null,
+      "name": "Directional Light",
+      "position": [
+        20,
+        50,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "order": 0.6644431107322474
+    },
+    "a1d287a0-691b-462b-b613-8877a9e781ff": {
+      "id": "a1d287a0-691b-462b-b613-8877a9e781ff",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.7071067811865476,
+        8.659560562354933e-17,
+        8.659560562354933e-17,
+        -0.7071067811865475
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "conejo",
+      "imageTarget": {
+        "name": "conejo"
+      },
+      "order": 2.7972884124320236,
+      "hidden": false
+    },
+    "ba84a91c-f370-4a7f-84b2-dbe703ea5d2c": {
+      "id": "ba84a91c-f370-4a7f-84b2-dbe703ea5d2c",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.7212016861850223,
+        1.7664346730523225e-16,
+        -3.55868462866752e-32,
+        0.6927251459589732
+      ],
+      "scale": [
+        0.5801021655089462,
+        0.5801021655089462,
+        0.5801021655089462
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "a1d287a0-691b-462b-b613-8877a9e781ff",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/cuy.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "cuy.glb",
+      "order": 1.0127200139731216
+    },
+    "8c170ec1-8fe5-464c-b5aa-d79b17fc48af": {
+      "id": "8c170ec1-8fe5-464c-b5aa-d79b17fc48af",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "a1d287a0-691b-462b-b613-8877a9e781ff",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/1Mira_es_un_conejo.m4a"
+        },
+        "paused": true,
+        "loop": false,
+        "positional": false
+      },
+      "name": "1Mira_es_un_conejo.m4a",
+      "order": 2.8200494156336973
+    },
+    "28784ec4-fba5-4a3b-ac0d-22bc59453495": {
+      "id": "28784ec4-fba5-4a3b-ac0d-22bc59453495",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.7071067811865476,
+        8.659560562354933e-17,
+        8.659560562354933e-17,
+        -0.7071067811865475
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "cerdo",
+      "imageTarget": {
+        "name": "cerdo"
+      },
+      "order": 7.141485520670005,
+      "hidden": false
+    },
+    "f6166125-e685-4140-a303-ec104e173a24": {
+      "id": "f6166125-e685-4140-a303-ec104e173a24",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "28784ec4-fba5-4a3b-ac0d-22bc59453495",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/1Mira_es_un_cerdo.m4a"
+        },
+        "paused": true
+      },
+      "name": "1Mira_es_un_oso.m4a (2)",
+      "order": 1.8109774984368952
+    },
+    "a6232c28-276c-4057-9627-e91430e9692b": {
+      "id": "a6232c28-276c-4057-9627-e91430e9692b",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.6627021878934019,
+        0.15946410548265524,
+        0.17118271530270895,
+        0.7114024790549345
+      ],
+      "scale": [
+        0.8232666090282622,
+        0.8232666090282622,
+        0.8232666090282622
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "28784ec4-fba5-4a3b-ac0d-22bc59453495",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/cerdo.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "cerdo.glb",
+      "order": 3.524979404434162
+    },
+    "9666f8e2-6309-4fa8-b633-12b0c15194c8": {
+      "id": "9666f8e2-6309-4fa8-b633-12b0c15194c8",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.7071067811865476,
+        8.659560562354933e-17,
+        8.659560562354933e-17,
+        -0.7071067811865475
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "gallo",
+      "imageTarget": {
+        "name": "gallo"
+      },
+      "order": 8.925384623550348,
+      "hidden": true
+    },
+    "83172274-9c7d-4616-80f5-1de6ee1e53e9": {
+      "id": "83172274-9c7d-4616-80f5-1de6ee1e53e9",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "9666f8e2-6309-4fa8-b633-12b0c15194c8",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/1_gallo.ogg"
+        },
+        "paused": true
+      },
+      "name": "1Mira_es_un_oso.m4a (3)",
+      "order": 1.8109774984368952
+    },
+    "99c30ee3-6a4f-4f25-b4ce-abd671b1063b": {
+      "id": "99c30ee3-6a4f-4f25-b4ce-abd671b1063b",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.6564249105477208,
+        1.6077773311657074e-16,
+        8.169467573032474e-33,
+        0.7543913684636222
+      ],
+      "scale": [
+        0.7764312802948828,
+        0.776431280294883,
+        0.776431280294883
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "9666f8e2-6309-4fa8-b633-12b0c15194c8",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Gallo.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "Gallo.glb",
+      "order": 2.942078627761858
+    },
+    "2489e1ff-417f-4e4a-9790-6f0e62fdda33": {
+      "id": "2489e1ff-417f-4e4a-9790-6f0e62fdda33",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.7071067811865476,
+        8.659560562354933e-17,
+        8.659560562354933e-17,
+        -0.7071067811865475
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "oveja",
+      "imageTarget": {
+        "name": "oveja"
+      },
+      "order": 10.18501379094804,
+      "hidden": true
+    },
+    "e212dc35-d8bb-418f-94b2-6f43a93805e9": {
+      "id": "e212dc35-d8bb-418f-94b2-6f43a93805e9",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "2489e1ff-417f-4e4a-9790-6f0e62fdda33",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/1Es_una_oveja.m4a"
+        },
+        "paused": true
+      },
+      "name": "1Mira_es_un_oso.m4a (4)",
+      "order": 1.8109774984368952
+    },
+    "e50927e7-103e-483a-a85c-9b81e920200b": {
+      "id": "e50927e7-103e-483a-a85c-9b81e920200b",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.7085982195178415,
+        0.08505329382339685,
+        0.08347814575719492,
+        0.6954753048720539
+      ],
+      "scale": [
+        0.7091262755885137,
+        0.7091262755885138,
+        0.7091262755885139
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "2489e1ff-417f-4e4a-9790-6f0e62fdda33",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Oveja.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "Oveja.glb",
+      "order": 2.8322380135125
+    },
+    "e055edd0-1973-4251-9da7-fee91927cce3": {
+      "id": "e055edd0-1973-4251-9da7-fee91927cce3",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "pato",
+      "imageTarget": {
+        "name": "pato"
+      },
+      "order": 20.521526287674696,
+      "hidden": true
+    },
+    "86309086-0537-40b8-a993-954fb8d8c18a": {
+      "id": "86309086-0537-40b8-a993-954fb8d8c18a",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "e055edd0-1973-4251-9da7-fee91927cce3",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/1Mira_es_un_pato.m4a"
+        },
+        "paused": true
+      },
+      "name": "1Mira_es_un_oso.m4a (11)",
+      "order": 1.8109774984368952
+    },
+    "31e5767e-5e78-4471-845b-a6159eaf2f76": {
+      "id": "31e5767e-5e78-4471-845b-a6159eaf2f76",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.5983493732089592,
+        -0.39023949283627424,
+        -0.3822749233106627,
+        0.5861373975606402
+      ],
+      "scale": [
+        0.7371241718607684,
+        0.7371241718607683,
+        0.737124171860769
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "e055edd0-1973-4251-9da7-fee91927cce3",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Pato.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "Pato.glb",
+      "order": 3.1601011258343967
+    },
+    "e0b8142c-9792-4356-9e97-297d1405a616": {
+      "id": "e0b8142c-9792-4356-9e97-297d1405a616",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "pan",
+      "imageTarget": {
+        "name": "pan"
+      },
+      "order": 25.033407121207357,
+      "hidden": true
+    },
+    "6bd7f386-2e1a-473b-b49d-3b560dd69530": {
+      "id": "6bd7f386-2e1a-473b-b49d-3b560dd69530",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "e0b8142c-9792-4356-9e97-297d1405a616",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/2Mira_es_pan.m4a"
+        },
+        "paused": true
+      },
+      "name": "2Mira_es_pan.m4a",
+      "order": 1.695772081593271
+    },
+    "1c96fa8c-9bf8-444a-a026-f36aa419efe2": {
+      "id": "1c96fa8c-9bf8-444a-a026-f36aa419efe2",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.7059483040598543,
+        0.29193109390075384,
+        0.14695365519028136,
+        0.6283453283307998
+      ],
+      "scale": [
+        0.8085655502908979,
+        0.8085655502908986,
+        0.8085655502908985
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "e0b8142c-9792-4356-9e97-297d1405a616",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Pan.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "Pan.glb (1)",
+      "order": 3.5952811557036206
+    },
+    "0d0beb52-43a3-4f84-b43b-67b31c5aafc7": {
+      "id": "0d0beb52-43a3-4f84-b43b-67b31c5aafc7",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "huevo",
+      "imageTarget": {
+        "name": "huevo"
+      },
+      "order": 26.875148313772655,
+      "hidden": true
+    },
+    "10ac8361-0e9c-42d5-a8fe-c9eeac6fa7a3": {
+      "id": "10ac8361-0e9c-42d5-a8fe-c9eeac6fa7a3",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "0d0beb52-43a3-4f84-b43b-67b31c5aafc7",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/2Es_huevo.m4a"
+        },
+        "paused": true
+      },
+      "name": "2Mira_es_pan.m4a (1)",
+      "order": 1.695772081593271
+    },
+    "b7378f9d-96d4-41fa-b44b-f29faac76895": {
+      "id": "b7378f9d-96d4-41fa-b44b-f29faac76895",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.5523376183486199,
+        0.29770843704943184,
+        0.3694415244703884,
+        0.6854238118591696
+      ],
+      "scale": [
+        0.6214293157371072,
+        0.6214293157371072,
+        0.6214293157371075
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "0d0beb52-43a3-4f84-b43b-67b31c5aafc7",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Huevo.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "Huevo.glb",
+      "order": 3.164597081646771
+    },
+    "056af22b-16e3-4cc9-9510-12ae60226877": {
+      "id": "056af22b-16e3-4cc9-9510-12ae60226877",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "leche",
+      "imageTarget": {
+        "name": "leche"
+      },
+      "order": 28.326799792411176,
+      "hidden": true
+    },
+    "faec56f2-5b55-4c6d-91e4-bf784e1ccef5": {
+      "id": "faec56f2-5b55-4c6d-91e4-bf784e1ccef5",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "056af22b-16e3-4cc9-9510-12ae60226877",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/2Leche.m4a"
+        },
+        "paused": true
+      },
+      "name": "2Mira_es_pan.m4a (2)",
+      "order": 1.695772081593271
+    },
+    "15586289-f23c-4959-a383-5370cf13d4fb": {
+      "id": "15586289-f23c-4959-a383-5370cf13d4fb",
+      "position": [
+        -3.3193384806424316e-17,
+        0.13552227805410855,
+        3.009199068906477e-17
+      ],
+      "rotation": [
+        0.7575578589155494,
+        1.8554816141796987e-16,
+        9.441295552813644e-32,
+        0.6527680218847187
+      ],
+      "scale": [
+        0.5812678742943915,
+        0.5812678742943916,
+        0.5812678742943916
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "056af22b-16e3-4cc9-9510-12ae60226877",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Leche.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "Leche.glb",
+      "order": 3.2692283826772526
+    },
+    "45fbc096-8652-4874-98ff-f4a69731adbc": {
+      "id": "45fbc096-8652-4874-98ff-f4a69731adbc",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "cuchara",
+      "imageTarget": {
+        "name": "cuchara"
+      },
+      "order": 29.68679532638804,
+      "hidden": true
+    },
+    "a02e1d5c-4aa3-4615-aac5-3861d17397d7": {
+      "id": "a02e1d5c-4aa3-4615-aac5-3861d17397d7",
+      "position": [
+        -4.395462379266835e-17,
+        0.17945837045943075,
+        3.984776296915421e-17
+      ],
+      "rotation": [
+        0.6888664182508736,
+        1.6872361083020668e-16,
+        -3.40078644473341e-32,
+        0.7248883071247685
+      ],
+      "scale": [
+        0.6939683890547699,
+        0.6939683890547694,
+        0.6939683890547694
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "45fbc096-8652-4874-98ff-f4a69731adbc",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Cuchara.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "Cuchara.glb",
+      "order": 1.022574039905157
+    },
+    "9f15bcec-4cab-424e-8189-da20ff9274ef": {
+      "id": "9f15bcec-4cab-424e-8189-da20ff9274ef",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "45fbc096-8652-4874-98ff-f4a69731adbc",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/2cuchara.ogg"
+        },
+        "paused": true
+      },
+      "name": "2cuchara.ogg",
+      "order": 2.4103954431805197
+    },
+    "7dcb8e40-e750-4a01-aeee-2e61f72aa544": {
+      "id": "7dcb8e40-e750-4a01-aeee-2e61f72aa544",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "plato",
+      "imageTarget": {
+        "name": "plato"
+      },
+      "order": 31.573131655855363,
+      "hidden": true
+    },
+    "698aaaad-0795-452e-9668-8251acc1db0f": {
+      "id": "698aaaad-0795-452e-9668-8251acc1db0f",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "7dcb8e40-e750-4a01-aeee-2e61f72aa544",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/2Un_plato.m4a"
+        },
+        "paused": true
+      },
+      "name": "2Un_plato.m4a",
+      "order": 1.4880268831010732
+    },
+    "51b2c370-3d28-4a47-b03b-26357ba1e4cc": {
+      "id": "51b2c370-3d28-4a47-b03b-26357ba1e4cc",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.7130301558377914,
+        1.7464201960845793e-16,
+        1.4064030887655327e-31,
+        0.7011333659625214
+      ],
+      "scale": [
+        0.5129590420332737,
+        0.512959042033274,
+        0.512959042033274
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "7dcb8e40-e750-4a01-aeee-2e61f72aa544",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Plato.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "Plato.glb",
+      "order": 3.4451714503828264
+    },
+    "f1675c22-bf8f-4e19-aaba-e0bff237f898": {
+      "id": "f1675c22-bf8f-4e19-aaba-e0bff237f898",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "azul",
+      "imageTarget": {
+        "name": "azul"
+      },
+      "order": 47.626122883750135,
+      "hidden": true
+    },
+    "1b7b5a74-e92c-4506-b4ca-6213089ba9f2": {
+      "id": "1b7b5a74-e92c-4506-b4ca-6213089ba9f2",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "f1675c22-bf8f-4e19-aaba-e0bff237f898",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/3_azul.ogg"
+        },
+        "paused": true
+      },
+      "name": "3_azul.ogg",
+      "order": 1.5837902867172917
+    },
+    "78faafe1-43c4-42a3-8ac1-2818eb944aa1": {
+      "id": "78faafe1-43c4-42a3-8ac1-2818eb944aa1",
+      "position": [
+        3.093683686331369e-17,
+        -0.12630922191138347,
+        -1.5952912575492185e-17
+      ],
+      "rotation": [
+        0.37713763207139495,
+        9.23720787908492e-17,
+        3.32717580335561e-33,
+        0.926157225570033
+      ],
+      "scale": [
+        0.6853865937159184,
+        0.6853865937159185,
+        0.6853865937159185
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "f1675c22-bf8f-4e19-aaba-e0bff237f898",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Color_azul.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "Color_azul.glb",
+      "order": 3.3255824822345277
+    },
+    "3bd2d926-3c0a-4057-ad16-b4ef7806f301": {
+      "id": "3bd2d926-3c0a-4057-ad16-b4ef7806f301",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "amarilo",
+      "imageTarget": {
+        "name": "amarrilo"
+      },
+      "order": 49.19553098241398,
+      "hidden": true
+    },
+    "eb64383e-14bc-418a-bb92-d654ccf082d5": {
+      "id": "eb64383e-14bc-418a-bb92-d654ccf082d5",
+      "position": [
+        2.5240134891733388e-17,
+        -0.10305067105595903,
+        -2.288184554187978e-17
+      ],
+      "rotation": [
+        0.27971392907242604,
+        6.851015358309526e-17,
+        -4.97488687577906e-32,
+        0.960083391108744
+      ],
+      "scale": [
+        0.6950074131742827,
+        0.6950074131742825,
+        0.6950074131742825
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "3bd2d926-3c0a-4057-ad16-b4ef7806f301",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/color_amarillo.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "color_amarillo.glb",
+      "order": 1.6422596760369534
+    },
+    "03b643c7-22f0-4ae4-ae93-d78edc4e6565": {
+      "id": "03b643c7-22f0-4ae4-ae93-d78edc4e6565",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "3bd2d926-3c0a-4057-ad16-b4ef7806f301",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/3Color_amarillo_.m4a"
+        },
+        "paused": true
+      },
+      "name": "3Color_amarillo_.m4a",
+      "order": 3.267596871110083
+    },
+    "8accd180-a042-447f-bcfd-150ee8e27d21": {
+      "id": "8accd180-a042-447f-bcfd-150ee8e27d21",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "verde",
+      "imageTarget": {
+        "name": "verde"
+      },
+      "order": 50.62104574922674,
+      "hidden": true
+    },
+    "25bb215e-a00b-40f9-847c-076f2532d250": {
+      "id": "25bb215e-a00b-40f9-847c-076f2532d250",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "8accd180-a042-447f-bcfd-150ee8e27d21",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/3Color_verde.m4a"
+        },
+        "paused": true
+      },
+      "name": "3Color_verde.m4a",
+      "order": 1.2969778561222567
+    },
+    "4ef00fc7-ee4c-4a45-8942-2a0fcbc82c31": {
+      "id": "4ef00fc7-ee4c-4a45-8942-2a0fcbc82c31",
+      "position": [
+        2.762020240945013e-17,
+        -0.1127680341331085,
+        0.04012047989060497
+      ],
+      "rotation": [
+        0.38843342935484826,
+        9.513875118824889e-17,
+        -4.012890548172489e-32,
+        0.9214767880742478
+      ],
+      "scale": [
+        0.6583351419076665,
+        0.6583351419076666,
+        0.6583351419076666
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "8accd180-a042-447f-bcfd-150ee8e27d21",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/color_verde.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "color_verde.glb",
+      "order": 2.6496011102495496
+    },
+    "a0620e8e-c779-419b-ada0-cd97e696c7e2": {
+      "id": "a0620e8e-c779-419b-ada0-cd97e696c7e2",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "rojo",
+      "imageTarget": {
+        "name": "rojo"
+      },
+      "order": 63.88651316745148,
+      "hidden": true
+    },
+    "21b32e80-ac46-470a-b0b2-4c4fb2272b5b": {
+      "id": "21b32e80-ac46-470a-b0b2-4c4fb2272b5b",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "a0620e8e-c779-419b-ada0-cd97e696c7e2",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/1rojo.ogg"
+        },
+        "paused": true
+      },
+      "name": "1rojo.ogg",
+      "order": 1.8327046252037626
+    },
+    "06a1d7bd-ce97-4225-8955-bf5847fa4842": {
+      "id": "06a1d7bd-ce97-4225-8955-bf5847fa4842",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.22740645900600207,
+        5.569851842542683e-17,
+        1.8986371747280588e-32,
+        0.973799929350147
+      ],
+      "scale": [
+        0.7038073900813007,
+        0.7038073900813008,
+        0.7038073900813008
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "a0620e8e-c779-419b-ada0-cd97e696c7e2",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/color_rojo_.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "color_rojo_.glb",
+      "order": 3.467847290625484
+    },
+    "27aa7fbe-ed65-4fe3-ab11-516693a427f5": {
+      "id": "27aa7fbe-ed65-4fe3-ab11-516693a427f5",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "arcoiris",
+      "imageTarget": {
+        "name": "arcoiris"
+      },
+      "order": 68.36132627526332,
+      "hidden": true
+    },
+    "df041ce2-e9ea-412f-8c22-8352971c68cb": {
+      "id": "df041ce2-e9ea-412f-8c22-8352971c68cb",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.5585336463665178,
+        1.368012884477711e-16,
+        7.42991025519836e-33,
+        0.8294818659118002
+      ],
+      "scale": [
+        0.765641421251206,
+        0.765641421251206,
+        0.765641421251206
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "27aa7fbe-ed65-4fe3-ab11-516693a427f5",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/arcoiris.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "arcoiris.glb",
+      "order": 1.5494156852017893
+    },
+    "b61e8a8d-5244-4d67-a187-e8ddd7ca9372": {
+      "id": "b61e8a8d-5244-4d67-a187-e8ddd7ca9372",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "27aa7fbe-ed65-4fe3-ab11-516693a427f5",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/3Arcoiris_.m4a"
+        },
+        "paused": true
+      },
+      "name": "3Arcoiris_.m4a",
+      "order": 3.0383023323299154
+    },
+    "7c4b6492-b40b-4596-9f86-5fa51e3db552": {
+      "id": "7c4b6492-b40b-4596-9f86-5fa51e3db552",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "hijo",
+      "imageTarget": {
+        "name": "hijo"
+      },
+      "order": 71.68129163048391,
+      "hidden": true
+    },
+    "4da2aa36-cc3e-4fb4-b4c5-c12c6fc92dbc": {
+      "id": "4da2aa36-cc3e-4fb4-b4c5-c12c6fc92dbc",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.6105117961492202,
+        1.4953226339916875e-16,
+        2.3344394245666225e-32,
+        0.7920071633278659
+      ],
+      "scale": [
+        0.5830939944612118,
+        0.583093994461212,
+        0.583093994461212
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "7c4b6492-b40b-4596-9f86-5fa51e3db552",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/hijo.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "hijo.glb",
+      "order": 1.870682077861088
+    },
+    "41978492-6f94-4b3a-be4e-fcb6773c20bd": {
+      "id": "41978492-6f94-4b3a-be4e-fcb6773c20bd",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.989733556333704,
+        2.424148063545593e-16,
+        2.8021067914388726e-32,
+        -0.14292476156019623
+      ],
+      "scale": [
+        1,
+        1.0000000000000007,
+        1.0000000000000007
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "7c4b6492-b40b-4596-9f86-5fa51e3db552",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/4Hijo.m4a"
+        },
+        "paused": true
+      },
+      "name": "4Hijo.m4a",
+      "order": 3.759463199585548
+    },
+    "b8de9278-925c-4dbd-9588-c1a7f365e418": {
+      "id": "b8de9278-925c-4dbd-9588-c1a7f365e418",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "hija",
+      "imageTarget": {
+        "name": "hija"
+      },
+      "order": 73.46687423726948,
+      "hidden": false
+    },
+    "4dcfe744-402f-4c5f-8c3a-393957d22293": {
+      "id": "4dcfe744-402f-4c5f-8c3a-393957d22293",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "b8de9278-925c-4dbd-9588-c1a7f365e418",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/4Hija.m4a"
+        },
+        "paused": true
+      },
+      "name": "4Hija.m4a",
+      "order": 1.7358527331066047
+    },
+    "8d06a926-96c9-453b-9308-6a99c0774713": {
+      "id": "8d06a926-96c9-453b-9308-6a99c0774713",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.6843754357996937,
+        1.6762363737343396e-16,
+        -1.6905017010139815e-32,
+        0.7291297983719903
+      ],
+      "scale": [
+        0.47716604047600253,
+        0.47716604047600253,
+        0.47716604047600253
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "b8de9278-925c-4dbd-9588-c1a7f365e418",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Hija.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "Hija.glb",
+      "order": 3.5092954635812923
+    },
+    "4bab4f4b-1e26-4a4d-9e8b-a0be42efabb2": {
+      "id": "4bab4f4b-1e26-4a4d-9e8b-a0be42efabb2",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "papi",
+      "imageTarget": {
+        "name": "papá"
+      },
+      "order": 79.6838376506815,
+      "hidden": false
+    },
+    "6e9e4141-810a-4174-bf79-d0423ba252ad": {
+      "id": "6e9e4141-810a-4174-bf79-d0423ba252ad",
+      "position": [
+        -2.7919213627134395e-17,
+        0.11398884007443144,
+        2.5310606960189706e-17
+      ],
+      "rotation": [
+        0.701568496598094,
+        1.7183472274829534e-16,
+        0,
+        0.7126020239804896
+      ],
+      "scale": [
+        0.466791376986883,
+        0.46679137698688306,
+        0.46679137698688306
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "4bab4f4b-1e26-4a4d-9e8b-a0be42efabb2",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Pap.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "Pap.glb",
+      "order": 1.6543574322192653
+    },
+    "49b26829-b9ab-4dcf-b7d4-0942fb7afb4f": {
+      "id": "49b26829-b9ab-4dcf-b7d4-0942fb7afb4f",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "4bab4f4b-1e26-4a4d-9e8b-a0be42efabb2",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/4Papa.m4a"
+        },
+        "paused": true
+      },
+      "name": "4Papa.m4a",
+      "order": 3.001592661049755
+    },
+    "ab3fe58c-7d6c-4896-8b63-7a07cd959c11": {
+      "id": "ab3fe58c-7d6c-4896-8b63-7a07cd959c11",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "mama",
+      "imageTarget": {
+        "name": "mamá"
+      },
+      "order": 81.61790201945152,
+      "hidden": false
+    },
+    "d1ea677a-bf39-4952-8e3c-a3e5e47ce863": {
+      "id": "d1ea677a-bf39-4952-8e3c-a3e5e47ce863",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0.6460845152731567,
+        1.582450667215881e-16,
+        8.074480999420717e-33,
+        0.763265877086255
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "ab3fe58c-7d6c-4896-8b63-7a07cd959c11",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/4_mama.ogg"
+        },
+        "paused": true
+      },
+      "name": "4_mama.ogg",
+      "order": 1.2582784288897653
+    },
+    "5ed79747-4983-4cea-89c3-4eff0d1a9e13": {
+      "id": "5ed79747-4983-4cea-89c3-4eff0d1a9e13",
+      "position": [
+        -4.286555900655907e-17,
+        0.17501192603615895,
+        3.8860453973867714e-17
+      ],
+      "rotation": [
+        0.6615140443743308,
+        1.620242114068087e-16,
+        -7.396233921895704e-32,
+        0.7499327763843343
+      ],
+      "scale": [
+        0.6632169396241728,
+        0.6632169396241724,
+        0.6632169396241724
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "ab3fe58c-7d6c-4896-8b63-7a07cd959c11",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Mam.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "Mam.glb",
+      "order": 2.376135834636095
+    },
+    "9a25393c-2ef4-40f7-968f-2ea1d5ea5471": {
+      "id": "9a25393c-2ef4-40f7-968f-2ea1d5ea5471",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        -0.7071067811865476,
+        -8.659560562354932e-17,
+        -8.659560562354932e-17,
+        0.7071067811865475
+      ],
+      "scale": [
+        0.9525212911013603,
+        0.9525212911013603,
+        0.9525212911013603
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "components": {},
+      "name": "familia",
+      "imageTarget": {
+        "name": "familia"
+      },
+      "order": 84.87756878973296,
+      "hidden": false
+    },
+    "990387a1-291e-4d43-9913-eab66990c9cd": {
+      "id": "990387a1-291e-4d43-9913-eab66990c9cd",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "9a25393c-2ef4-40f7-968f-2ea1d5ea5471",
+      "components": {},
+      "audio": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/4_familia.ogg"
+        },
+        "paused": true
+      },
+      "name": "4_familia.ogg",
+      "order": 1.240546169172087
+    },
+    "3790a367-6d74-4d09-87dc-d2c1d7a070e0": {
+      "id": "3790a367-6d74-4d09-87dc-d2c1d7a070e0",
+      "position": [
+        -2.2440071763751427e-17,
+        0.0916185457691764,
+        1.988810597738815e-17
+      ],
+      "rotation": [
+        0.7188797970373858,
+        1.7607476848270659e-16,
+        -7.092701268345032e-32,
+        0.6951344024082589
+      ],
+      "scale": [
+        0.5945871667451789,
+        0.5945871667451788,
+        0.5945871667451788
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "9a25393c-2ef4-40f7-968f-2ea1d5ea5471",
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/Familia.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "Familia.glb",
+      "order": 2.7447564110499263
+    }
+  },
+  "spaces": {
+    "88453035-dc0f-486d-868a-8ff7c2fda864": {
+      "id": "88453035-dc0f-486d-868a-8ff7c2fda864",
+      "name": "Default Space",
+      "activeCamera": "a608ddd9-9379-464d-966f-5d8d8674c83c"
+    }
+  },
+  "entrySpaceId": "88453035-dc0f-486d-868a-8ff7c2fda864"
+}

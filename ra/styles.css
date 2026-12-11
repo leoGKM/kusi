@@ -1,0 +1,17 @@
+:root { font-family: system-ui, Arial, sans-serif; color: white; background: #000; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+.viewer-header, .viewer-controls { position: fixed; left: max(16px, env(safe-area-inset-left)); right: max(16px, env(safe-area-inset-right)); z-index: 999999; max-width: 650px; margin: auto; }
+.viewer-header { top: max(14px, env(safe-area-inset-top)); }
+.back-link { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 16px; border-radius: 14px; background: #383188; color: white; font-weight: 700; text-decoration: none; }
+.status-panel { margin-top: 10px; padding: 16px; border-radius: 16px; background: rgba(12,39,46,.9); pointer-events: none; }
+h1 { font-size: 1.15rem; margin: 0 0 10px; }
+#status { margin: 0; font-weight: 700; line-height: 1.5; }
+#instructions { font-size: .9rem; line-height: 1.5; margin: 10px 0 0; }
+.viewer-controls { bottom: max(16px, env(safe-area-inset-bottom)); }
+#sound { min-height: 48px; width: 100%; border: 0; border-radius: 14px; padding: 12px; background: #f7c954; color: #1a2827; font: inherit; font-weight: 800; cursor: pointer; }
+#sound:disabled { opacity: .65; cursor: wait; }
+#sound[hidden] { display: none; }
+#audio-status { font-size: .9rem; padding: 0 8px; text-shadow: 0 1px 4px black; }
+a:focus-visible, button:focus-visible { outline: 3px solid #55c3eb; outline-offset: 4px; }
+@media (max-height: 550px) { .status-panel { padding: 10px; } #instructions { font-size: .8rem; } }
