@@ -43,7 +43,7 @@ async function start() {
   title.textContent = `${category.label} · Kusi`;
   const cards = selectedCards(category);
   const allowed = new Map(cards.map((card) => [card.target, card.label || card.target]));
-  instructions.textContent = `Cartas disponibles: ${cards.map((card) => card.label || card.target).join(', ')}. Activa el audio si quieres escucharlas.`;
+  instructions.textContent = 'Activa el audio si quieres escucharlas.';
   show('Preparando realidad aumentada. Por favor, espera un momento.');
   const [reference, ...tracking] = await Promise.all([
     readJson(new URL('./escena-original.json', import.meta.url)),

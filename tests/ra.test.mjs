@@ -208,6 +208,8 @@ test('all four landing links open their category, viewer returns to categories, 
   const html = fs.readFileSync(new URL('index.html', root), 'utf8');
   const links = [...html.matchAll(/<a class="world-item" href="\.\/ra\.html\?categoria=([a-z]+)"/g)].map((match) => match[1]);
   assert.deepEqual(links.sort(), Object.keys(approved).sort());
+  assert(!/world-status|Abrir RA · 5 cartas disponibles/.test(html));
+  assert(!/aria-describedby="(?:colores|cocina|granja|familia)-status"/.test(html));
   assert(!/categoryModal|world-pending|RA en preparación/.test(html));
   assert.match(html, /id="downloadModal"/);
   for (const part of [1, 2]) assert(html.includes(`./landing/manuales/manual_parte${part}.jpeg`));
@@ -324,6 +326,7 @@ test('each category initializes only its five targets/models and routes all five
   for (const [name, group] of Object.entries(config.categories)) {
     const selected = selectedCards(group);
     const { calls, elements, audio, events } = await simulateApp(`?categoria=${name}`);
+    assert.equal(elements.instructions.textContent, 'Activa el audio si quieres escucharlas. Los modelos pueden tardar en aparecer la primera vez.');
     assert.deepEqual(calls.fetches, ['ra/categorias.json', 'ra/escena-original.json', ...selected.map((card) => card.trackingFile)]);
     assert.equal(calls.runtimes, 1);
     assert.equal(calls.audios, 1);
